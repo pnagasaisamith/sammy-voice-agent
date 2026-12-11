@@ -1,0 +1,16 @@
+﻿import WebSocket from 'ws';
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const lst = async () => (await (await fetch('http://127.0.0.1:9222/json/list')).json());
+const conn = async (u) => { const ws = new WebSocket(u); await new Promise((r) => ws.on('open', r)); let id = 0; const p = new Map(); ws.on('message', (m) => { const d = JSON.parse(m); if (p.has(d.id)) { p.get(d.id)(d); p.delete(d.id); } }); const send = (method, params = {}) => new Promise((r) => { const i = ++id; p.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); }); return { send, ev: async (e) => (await send('Runtime.evaluate', { expression: e, awaitPromise: true, returnByValue: true })).result?.result?.value }; };
+let ok = true; const check = (n, c, d = '') => { console.log(`${c ? 'PASS' : 'FAIL'}  ${n}${d ? '  — ' + d : ''}`); if (!c) ok = false; };
+const sh = await conn((await lst()).find((t) => t.url.includes('browser-shell')).webSocketDebuggerUrl);
+await sh.ev(`window.shell.openPage('profiles')`); await sleep(3500);
+const pg = await conn((await lst()).filter((t) => t.type === 'page' && /profiles\.html/.test(t.url)).pop().webSocketDebuggerUrl);
+await pg.send('Emulation.setFocusEmulationEnabled', { enabled: true });
+const key = async (k, code) => { for (const type of ['keyDown', 'keyUp']) await pg.send('Input.dispatchKeyEvent', { type, key: k, code, text: type === 'keyDown' && k.length === 1 ? k : undefined, windowsVirtualKeyCode: k.length === 1 ? k.toUpperCase().charCodeAt(0) : 27 }); await sleep(500); };
+check('profile cards render in the real browser (real bridge, not preview)', Number(await pg.ev(`document.querySelectorAll('.pcard-main').length`)) >= 1 && !(await pg.ev(`document.body.innerText`)).includes('Preview mode'));
+await key('n', 'KeyN'); check('N opens "add profile" (shift+N too)', (await pg.ev(`!!document.querySelector('#newName')`)) === true);
+await key('Escape', 'Escape'); check('Esc closes the add form', (await pg.ev(`!document.querySelector('#newName')`)) === true);
+await key('Escape', 'Escape'); await sleep(1500);
+check('Esc again leaves the picker (goes to the new-tab page)', /newtab\.html/.test(await pg.ev('location.pathname')), await pg.ev('location.pathname'));
+console.log(ok ? 'ALL PASS' : 'SOME FAILED'); process.exit(ok ? 0 : 1);

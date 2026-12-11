@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>New tab</title>
+<link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="atmos" aria-hidden="true">
+    <div class="aurora a1"></div>
+    <div class="aurora a2"></div>
+    <div class="aurora a3"></div>
+    <div class="beam b1"></div>
+    <div class="beam b2"></div>
+    <div class="beam b3"></div>
+    <canvas id="field" class="field"></canvas>
+    <div class="vignette"></div>
+  </div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="brand">
+      <div class="core-wrap" aria-hidden="true">
+        <canvas id="core"></canvas>
+        <div class="core-floor"></div>
+      </div>
+
+      <h1 class="mark" id="brand"><span class="dot" aria-hidden="true"></span><span class="word">Sammy</span></h1>
+      <p class="tagline">Your browser has an operator.</p>
+      <p id="hi" class="hi">Good day</p>
+
+      <form id="f" action="https://www.google.com/search" method="get" role="search">
+        <span class="ring" aria-hidden="true"></span>
+        <svg class="lens" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label for="q" class="sr">Search the web or type a URL</label>
+        <input id="q" name="q" type="text" autocomplete="off" spellcheck="false" placeholder="Search the web or type a URL" autofocus>
+        <kbd aria-hidden="true">Enter</kbd>
+      </form>
+
+      <div class="chips" role="group" aria-label="Try Sammy">
+        <button class="chip fx" type="button" data-prompt="Click the sign-in button on this page">
+          <svg class="ic ic-click" viewBox="0 0 24 24" aria-hidden="true"><path class="arrow" d="M6 4l11 6.2-4.6 1.4 2.8 5.2-2 1.1-2.8-5.2L7 16z"/><path class="tap" d="M3.5 7.5h-2M5 3.5L3.6 2.1M9 2.5V.8"/></svg>
+          <span>Click what I mean</span>
+        </button>
+        <button class="chip fx" type="button" data-prompt="Read this page out loud to me">
+          <svg class="ic ic-voice" viewBox="0 0 24 24" aria-hidden="true"><path class="v1" d="M5 10v4"/><path class="v2" d="M9 6v12"/><path class="v3" d="M13 8v8"/><path class="v4" d="M17 4v16"/><path class="v5" d="M21 10v4"/></svg>
+          <span>Voice</span>
+        </button>
+        <button class="chip fx" type="button" data-prompt="Block the ads on this site">
+          <svg class="ic ic-shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.1 8.2-7.5 9.8-4.4-1.6-7.5-5.2-7.5-9.8V5.8z"/><path class="check" d="M8.6 12.1l2.4 2.4 4.6-4.8"/></svg>
+          <span>Ad shield</span>
+        </button>
+        <button class="chip fx" type="button" data-prompt="Plan a weekend trip to Goa and compare flight options">
+          <svg class="ic ic-mission" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path class="route" d="M6.8 17c4-1 2-6 6-7s3.5-2 4.6-2.6"/></svg>
+          <span>Missions</span>
+        </button>
+        <button class="chip fx" type="button" data-prompt="Research the best laptops for students and summarize the top picks">
+          <svg class="ic ic-research" viewBox="0 0 24 24" aria-hidden="true"><g class="glass"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></g><path class="spark" d="M10.5 7.5v6M7.5 10.5h6"/></svg>
+          <span>Research</span>
+        </button>
+      </div>
+
+      <p class="tip">Tell Sammy what you want in the panel on the right <span class="sep" aria-hidden="true"></span> <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd> to talk</p>
+
+      <nav class="tiles" aria-label="Shortcuts">
+        <a class="tile fx" href="https://www.youtube.com" data-tilt>
+          <span class="glyph g-play" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="fill mv" d="M10 9.2v5.6l4.8-2.8z"/></svg></span>
+          <span class="name">YouTube</span>
+        </a>
+        <a class="tile fx" href="https://mail.google.com" data-tilt>
+          <span class="glyph g-mail" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path class="mv" d="M3.8 7l8.2 6 8.2-6"/></svg></span>
+          <span class="name">Gmail</span>
+        </a>
+        <a class="tile fx" href="https://web.whatsapp.com" data-tilt>
+          <span class="glyph g-chat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.8a8.2 8.2 0 0 0-7.1 12.3L3.8 20.2l4.2-1.1A8.2 8.2 0 1 0 12 3.8z"/><g class="mv"><circle class="fill" cx="8.6" cy="12" r="1"/><circle class="fill" cx="12" cy="12" r="1"/><circle class="fill" cx="15.4" cy="12" r="1"/></g></svg></span>
+          <span class="name">WhatsApp</span>
+        </a>
+        <a class="tile fx" href="https://www.amazon.in" data-tilt>
+          <span class="glyph g-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path class="mv" d="M4 8l8 4 8-4M12 12v8"/></svg></span>
+          <span class="name">Amazon</span>
+        </a>
+        <a class="tile fx" href="https://www.instagram.com" data-tilt>
+          <span class="glyph g-cam" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle class="mv" cx="12" cy="12" r="4"/><circle class="fill" cx="17" cy="7" r="1.1"/></svg></span>
+          <span class="name">Instagram</span>
+        </a>
+        <a class="tile fx" href="https://news.google.com" data-tilt>
+          <span class="glyph g-news" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path class="mv" d="M7 9h5M7 12.5h10M7 16h10"/><rect class="fill" x="14" y="8" width="3" height="2.2" rx=".4"/></svg></span>
+          <span class="name">News</span>
+        </a>
+      </nav>
+
+      <a class="cue" href="#can"><span>What Sammy can do</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+    </section>
+
+    <!-- ================= BELOW THE FOLD ================= -->
+    <section class="can" id="can" aria-labelledby="can-h">
+      <header class="can-head" data-reveal>
+        <p class="eyebrow">Built in, not bolted on</p>
+        <h2 id="can-h">What Sammy can do</h2>
+        <p class="lede">Sammy sees every tab in this browser and can act in them for you. Ask in plain words, in the panel or out loud.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card fx" data-tilt data-reveal>
+          <div class="card-ic ic-click" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="arrow" d="M6 4l11 6.2-4.6 1.4 2.8 5.2-2 1.1-2.8-5.2L7 16z"/><path class="tap" d="M3.5 7.5h-2M5 3.5L3.6 2.1M9 2.5V.8"/></svg></div>
+          <h3>Click what I mean</h3>
+          <p>Describe a button, link or field in plain words. Sammy finds it on the page and clicks it for you.</p>
+        </article>
+        <article class="card fx" data-tilt data-reveal>
+          <div class="card-ic ic-voice" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="v1" d="M5 10v4"/><path class="v2" d="M9 6v12"/><path class="v3" d="M13 8v8"/><path class="v4" d="M17 4v16"/><path class="v5" d="M21 10v4"/></svg></div>
+          <h3>Talk to it</h3>
+          <p>Press <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd> and say what you want. Sammy listens, answers and acts.</p>
+        </article>
+        <article class="card fx" data-tilt data-reveal>
+          <div class="card-ic ic-shield" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.1 8.2-7.5 9.8-4.4-1.6-7.5-5.2-7.5-9.8V5.8z"/><path class="check" d="M8.6 12.1l2.4 2.4 4.6-4.8"/></svg></div>
+          <h3>Ad shield</h3>
+          <p>Ads are blocked before they load, so pages stay clean, quiet and quick.</p>
+        </article>
+        <article class="card fx" data-tilt data-reveal>
+          <div class="card-ic ic-mission" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path class="route" d="M6.8 17c4-1 2-6 6-7s3.5-2 4.6-2.6"/></svg></div>
+          <h3>Missions</h3>
+          <p>Give Sammy a goal with several steps. It plans the route, works through the tabs, and remembers what worked for next time.</p>
+        </article>
+        <article class="card fx" data-tilt data-reveal>
+          <div class="card-ic ic-research" aria-hidden="true"><svg viewBox="0 0 24 24"><g class="glass"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></g><path class="spark" d="M10.5 7.5v6M7.5 10.5h6"/></svg></div>
+          <h3>Research</h3>
+          <p>Ask a real question. Sammy reads across pages and brings back the part that matters.</p>
+        </article>
+        <article class="card fx" data-tilt data-reveal>
+          <div class="card-ic ic-eye" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle class="pupil" cx="12" cy="12" r="3"/></svg></div>
+          <h3>Explain the screen</h3>
+          <p>Not sure what you are looking at? Ask Sammy and it explains what is on screen, or does it for you.</p>
+        </article>
+      </div>
+
+      <div class="status" role="list" aria-label="Sammy status" data-reveal>
+        <div class="stat" role="listitem">
+          <span class="led" aria-hidden="true"></span>
+          <span class="stat-k">Ad shield</span><span class="stat-v">Network filters</span>
+          <span class="bar" aria-hidden="true"><i></i></span>
+        </div>
+        <div class="stat" role="listitem">
+          <span class="led" aria-hidden="true"></span>
+          <span class="stat-k">Voice</span><span class="stat-v">Ctrl+Shift+Space</span>
+          <span class="bar" aria-hidden="true"><i></i></span>
+        </div>
+        <div class="stat stat-sammy" role="listitem">
+          <span class="led" aria-hidden="true"></span>
+          <span class="stat-k">Sammy</span><span class="stat-v">Online</span>
+          <span class="bar" aria-hidden="true"><i></i></span>
+        </div>
+      </div>
+
+      <p class="foot" data-reveal>Sammy Browser <span class="sep" aria-hidden="true"></span> Ask anything in the panel on the right</p>
+    </section>
+  </main>
+
+  <script src="newtab.js"></script>
+</body>
+</html>

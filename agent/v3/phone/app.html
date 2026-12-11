@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Sammy</title><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#05060a">
+<link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Sammy">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>/*CSS*/</style></head><body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<section id="pair" class="gate"><div class="card"><div class="orb big"></div>
+  <div id="loginBox" style="display:none"><h1>Sign in to Sammy</h1><p id="hint">Use the email and password you set on your laptop.</p>
+    <input class="in" id="em" type="email" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="Email">
+    <input class="in" id="pw" type="password" autocomplete="current-password" placeholder="Password">
+    <button class="go" id="loginBtn">Sign in</button><div id="lerr" class="e"></div></div>
+  <h1 id="pairH">Pair with your laptop</h1>
+  <p>On the laptop, open Sammy, go to Settings, then Use Sammy from your phone, and press "Pair a phone". Type the code it shows.</p>
+  <input class="in code" id="code" maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX">
+  <button class="go" id="pairBtn">Pair</button><div id="err" class="e"></div></div></section>
+
+<section id="start" class="gate"><div class="card"><div class="orb big"></div><h1>Sammy isn't running</h1>
+  <p id="startMsg">Your laptop is on, but Sammy hasn't been started. Start it from here.</p>
+  <button class="go" id="startBtn">Start Sammy on my laptop</button><div id="serr" class="e"></div></div></section>
+
+<div id="app">
+  <header class="top">
+    <div class="orb sm"></div>
+    <div class="who"><b>Sammy</b><span><i class="dot" id="dot"></i><span id="sub">connecting…</span></span></div>
+    <button class="round" id="stopBtn" aria-label="Stop" hidden>■</button>
+    <button class="round" id="searchBtn" aria-label="Search every action">⌕</button>
+  </header>
+
+  <main id="view">
+    <section class="page on" id="p-home">
+      <h2 class="hello" id="hello">Hey there</h2>
+      <div class="screencard" id="screencard">
+        <img id="peek" alt="Your laptop screen">
+        <div class="peekoff" id="peekoff"><span>🖥️</span><b id="peekTitle">See your laptop screen</b><small id="peekNote">Tap to show a live preview</small></div>
+        <button class="chip solid" id="openScreen">Control screen ↗</button>
+      </div>
+
+      <div class="player glass">
+        <div class="prow">
+          <button data-run="previous track" aria-label="Previous">⏮</button>
+          <button data-run="rewind 10 seconds" aria-label="Back 10 seconds">↺10</button>
+          <button data-run="pause" class="main" aria-label="Play or pause">⏯</button>
+          <button data-run="forward 10 seconds" aria-label="Forward 10 seconds">10↻</button>
+          <button data-run="next track" aria-label="Next">⏭</button>
+        </div>
+        <label class="slide"><span>🔊</span><input type="range" id="vol" min="0" max="100" value="50" aria-label="Volume"><output id="volv">50</output></label>
+        <label class="slide"><span>🔆</span><input type="range" id="bri" min="0" max="100" value="60" aria-label="Brightness"><output id="briv">60</output></label>
+      </div>
+
+      <div class="grid g4" id="quick"></div>
+      <h3 id="favH">Pinned <small>hold any button to pin it</small></h3>
+      <div class="grid g3" id="favs"></div>
+      <h3 id="recH" hidden>Recent</h3>
+      <div class="rail" id="recents"></div>
+    </section>
+
+    <section class="page" id="p-deck">
+      <input class="in" id="q" type="search" placeholder="Search every action and app…" autocomplete="off">
+      <div class="rail chips" id="cats"></div>
+      <div class="count" id="count"></div>
+      <div id="deck"></div>
+    </section>
+
+    <section class="page" id="p-ask">
+      <div id="chat"></div>
+      <div class="rail chips" id="ideas"></div>
+    </section>
+
+    <section class="page full" id="p-screen">
+      <iframe id="f-screen" title="Your laptop screen"></iframe>
+      <div class="cover" id="off"><span class="big-emoji">🖥️</span><b id="offTitle">Screen control is off</b><p id="offText"></p><button class="go" id="wakeBtn" hidden>Wake the screen</button></div>
+    </section>
+
+    <section class="page" id="p-more">
+      <h3>On the laptop</h3>
+      <div class="grid g3">
+        <button class="tile" id="openFiles"><em>📁</em><span>Browse files</span></button>
+        <button class="tile" id="sendFile"><em>📤</em><span>Send a file</span></button>
+        <button class="tile" id="typeBtn"><em>⌨️</em><span>Type on laptop</span></button>
+        <button class="tile" id="addBtn"><em>➕</em><span>Make a button</span></button>
+        <button class="tile" id="installBtn"><em>📲</em><span>Install app</span></button>
+        <button class="tile" id="clearBtn"><em>🧹</em><span>Clear chat</span></button>
+      </div>
+      <input type="file" id="file" hidden>
+      <h3>Look</h3>
+      <div class="swatches" id="swatches"></div>
+      <label class="sw"><span>Pure black</span><input type="checkbox" id="amoled"></label>
+      <label class="sw"><span>Vibrate on tap</span><input type="checkbox" id="haptic"></label>
+      <label class="sw"><span>Read answers aloud</span><input type="checkbox" id="speak"></label>
+      <label class="sw"><span>Voice language</span><select id="lang"><option value="en-IN">English</option><option value="te-IN">తెలుగు</option><option value="hi-IN">हिन्दी</option></select></label>
+      <div class="sbox glass"><h4>This phone</h4><div class="srow"><span>Signed in as</span><b id="sName">-</b></div><div class="srow"><span>Screen control</span><b id="sDesk">-</b></div><div class="srow"><span>Access</span><b id="sAcc">-</b></div></div>
+      <div class="sbox glass"><h4>Sammy on your laptop</h4><div class="srow"><span>Sammy server</span><b id="sSrv">checking…</b></div><button class="go" id="srvBtn">Start Sammy server</button><div id="srvMsg" class="e"></div></div>
+      <div class="sbox glass"><h4>Sign out</h4><p>Removes this phone from your laptop. You will need your password or a new pairing code to come back.</p><button class="go dng" id="signout">Sign out of this phone</button></div>
+    </section>
+
+    <section class="page full" id="p-files"><button class="chip solid back" id="filesBack">← Back</button><iframe id="f-files" title="Files on your laptop"></iframe></section>
+
+    <div id="down"><i class="spin"></i><b>Can't reach your laptop</b><span id="downMsg">Retrying…</span></div>
+  </main>
+
+  <div class="composer" id="composer">
+    <input id="say" type="text" placeholder="Tell your laptop anything…" autocomplete="off" enterkeyhint="send">
+    <button class="round solid" id="sendBtn" aria-label="Send">➤</button>
+  </div>
+
+  <nav class="dock glass">
+    <button data-tab="home" class="on"><em>⌂</em>Home</button>
+    <button data-tab="deck"><em>▦</em>Actions</button>
+    <button id="mic" class="micbtn" aria-label="Speak a command"><span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg></span></button>
+    <button data-tab="screen"><em>▣</em>Screen</button>
+    <button data-tab="more"><em>⋯</em>More</button>
+  </nav>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="listen"><div class="orb huge"></div><p id="heard">Listening…</p><button class="chip" id="cancelListen">Cancel</button></div>
+<script>/*JS*/</script></body></html>

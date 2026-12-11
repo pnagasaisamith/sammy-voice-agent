@@ -1,0 +1,256 @@
+{
+  "_comment": "Real token values read from 21st.dev theme pages (see extractedFrom21st); tokens marked in derivedTokens were computed to meet WCAG AA. Source of truth for Sammy Browser and its Settings/profile pages.",
+  "themes": [
+    {
+      "id": "swiss-red",
+      "name": "Swiss Red",
+      "source": "https://21st.dev/@serafimcloud/themes/swiss-red",
+      "author": "Serafim (serafimcloud)",
+      "dark": true,
+      "primaryAction": "red",
+      "accent": "#5EC8FF",
+      "accentSource": "Sammy light blue (theme accent is yellow #FFC517)",
+      "extractedFrom21st": {
+        "background": "#000000",
+        "card": "#0A0A0A",
+        "muted": "#1F1F1F",
+        "border": "#FFFFFF",
+        "foreground": "#FFFFFF",
+        "mfg": "#B2B2B2",
+        "red": "#FF0000"
+      },
+      "derivedTokens": [
+        "--carbon-3",
+        "--carbon-4",
+        "--ctl",
+        "--mut",
+        "--red-hi"
+      ],
+      "tokens": {
+        "--carbon-0": "#000000",
+        "--carbon-1": "#0A0A0A",
+        "--carbon-2": "#1F1F1F",
+        "--carbon-3": "#353535",
+        "--carbon-4": "#474747",
+        "--line": "#1F1F1F",
+        "--line-hi": "#FFFFFF",
+        "--ctl": "#858585",
+        "--fg": "#FFFFFF",
+        "--fg-2": "#B2B2B2",
+        "--mut": "#5E5E5E",
+        "--red": "#FF0000",
+        "--red-hi": "#FF7A7A"
+      }
+    },
+    {
+      "id": "pantheon-noir",
+      "name": "Pantheon Cyberpunk Noir",
+      "source": "https://21st.dev/@sh20raj/themes/pantheon-cyberpunk-noir-1789320790276",
+      "author": "Shaswat Raj (sh20raj)",
+      "dark": true,
+      "primaryAction": "red",
+      "accent": "#04B6D4",
+      "accentSource": "theme accent (cyan)",
+      "extractedFrom21st": {
+        "background": "#050508",
+        "card": "#0D0D12",
+        "muted": "#18181B",
+        "border": "#27272A",
+        "foreground": "#F4F4F5",
+        "mfg": "#A1A1AA",
+        "red": "#EF4444"
+      },
+      "derivedTokens": [
+        "--carbon-3",
+        "--carbon-4",
+        "--line-hi",
+        "--ctl",
+        "--mut",
+        "--red-hi"
+      ],
+      "tokens": {
+        "--carbon-0": "#050508",
+        "--carbon-1": "#0D0D12",
+        "--carbon-2": "#18181B",
+        "--carbon-3": "#2E2E31",
+        "--carbon-4": "#404042",
+        "--line": "#27272A",
+        "--line-hi": "#6F6F71",
+        "--ctl": "#7C7C7F",
+        "--fg": "#F4F4F5",
+        "--fg-2": "#A1A1AA",
+        "--mut": "#57575E",
+        "--red": "#EF4444",
+        "--red-hi": "#F37171"
+      }
+    },
+    {
+      "id": "cyber-neon",
+      "name": "Cyberpunk Neon",
+      "source": "https://21st.dev/@sh20raj/themes/cyberpunk-neon-1789321780521",
+      "author": "Shaswat Raj (sh20raj)",
+      "dark": true,
+      "primaryAction": "red",
+      "accent": "#21D3EE",
+      "accentSource": "theme accent (cyan)",
+      "extractedFrom21st": {
+        "background": "#030305",
+        "card": "#09090F",
+        "muted": "#13131E",
+        "border": "#1F1F2E",
+        "foreground": "#F8FAFC",
+        "mfg": "#94A3B8",
+        "red": "#F87171"
+      },
+      "derivedTokens": [
+        "--carbon-3",
+        "--carbon-4",
+        "--line-hi",
+        "--ctl",
+        "--mut"
+      ],
+      "tokens": {
+        "--carbon-0": "#030305",
+        "--carbon-1": "#09090F",
+        "--carbon-2": "#13131E",
+        "--carbon-3": "#2A2A34",
+        "--carbon-4": "#3C3D46",
+        "--line": "#1F1F2E",
+        "--line-hi": "#6B6C76",
+        "--ctl": "#77787C",
+        "--fg": "#F8FAFC",
+        "--fg-2": "#94A3B8",
+        "--mut": "#4F5664",
+        "--red": "#F87171",
+        "--red-hi": "#F87171"
+      }
+    },
+    {
+      "id": "slate-crimson",
+      "name": "Slate Dark",
+      "source": "https://21st.dev/@soulrenderlive-design/themes/slate-dark-1789202367405",
+      "author": "soulrenderlive-design",
+      "dark": true,
+      "primaryAction": "red",
+      "accent": "#5EC8FF",
+      "accentSource": "Sammy light blue (theme accent is dark red #66001A)",
+      "extractedFrom21st": {
+        "background": "#1A1A1A",
+        "card": "#1F1F1F",
+        "muted": "#262626",
+        "border": "#333333",
+        "foreground": "#FAFAFA",
+        "mfg": "#A6A6A6",
+        "red": "#E60039"
+      },
+      "derivedTokens": [
+        "--carbon-3",
+        "--carbon-4",
+        "--line-hi",
+        "--ctl",
+        "--mut",
+        "--red-hi"
+      ],
+      "tokens": {
+        "--carbon-0": "#1A1A1A",
+        "--carbon-1": "#1F1F1F",
+        "--carbon-2": "#262626",
+        "--carbon-3": "#3B3B3B",
+        "--carbon-4": "#4C4C4C",
+        "--line": "#333333",
+        "--line-hi": "#797979",
+        "--ctl": "#8D8D8D",
+        "--fg": "#FAFAFA",
+        "--fg-2": "#A6A6A6",
+        "--mut": "#636363",
+        "--red": "#E60039",
+        "--red-hi": "#F385A0"
+      }
+    },
+    {
+      "id": "coral-noir",
+      "name": "Coral Noir",
+      "source": "https://21st.dev/@serafimcloud/themes/coral-noir",
+      "author": "Serafim (serafimcloud)",
+      "dark": true,
+      "primaryAction": "red",
+      "accent": "#5EC8FF",
+      "accentSource": "Sammy light blue (theme chart-3 blue is #2F75E4)",
+      "extractedFrom21st": {
+        "background": "#000000",
+        "card": "#000000",
+        "muted": "#1C1C17",
+        "border": "#222222",
+        "foreground": "#FFFFFF",
+        "mfg": "#FFFFFF",
+        "red": "#D6544B"
+      },
+      "derivedTokens": [
+        "--carbon-1",
+        "--carbon-3",
+        "--carbon-4",
+        "--line-hi",
+        "--ctl",
+        "--mut",
+        "--red-hi"
+      ],
+      "tokens": {
+        "--carbon-0": "#000000",
+        "--carbon-1": "#0E0E0C",
+        "--carbon-2": "#1C1C17",
+        "--carbon-3": "#33332E",
+        "--carbon-4": "#454541",
+        "--line": "#222222",
+        "--line-hi": "#6F6F6F",
+        "--ctl": "#828281",
+        "--fg": "#FFFFFF",
+        "--fg-2": "#FFFFFF",
+        "--mut": "#878786",
+        "--red": "#D6544B",
+        "--red-hi": "#E1847D"
+      }
+    },
+    {
+      "id": "azure-mono",
+      "name": "Azure Mono",
+      "source": "https://21st.dev/@serafimcloud/themes/azure-mono",
+      "author": "Serafim (serafimcloud)",
+      "dark": true,
+      "primaryAction": "accent",
+      "accent": "#2B65FF",
+      "accentSource": "theme primary (blue)",
+      "extractedFrom21st": {
+        "background": "#000000",
+        "card": "#0F0F0F",
+        "muted": "#181818",
+        "border": "#26272E",
+        "foreground": "#FFFFFF",
+        "mfg": "#7B7E8C",
+        "red": "#FF6C35"
+      },
+      "derivedTokens": [
+        "--carbon-3",
+        "--carbon-4",
+        "--fg-2",
+        "--line-hi",
+        "--ctl",
+        "--mut"
+      ],
+      "tokens": {
+        "--carbon-0": "#000000",
+        "--carbon-1": "#0F0F0F",
+        "--carbon-2": "#181818",
+        "--carbon-3": "#2F2F2F",
+        "--carbon-4": "#424242",
+        "--line": "#26272E",
+        "--line-hi": "#727377",
+        "--ctl": "#7D7D7D",
+        "--fg": "#FFFFFF",
+        "--fg-2": "#9598A3",
+        "--mut": "#525459",
+        "--red": "#FF6C35",
+        "--red-hi": "#FF6C35"
+      }
+    }
+  ]
+}

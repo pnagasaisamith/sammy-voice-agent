@@ -1,0 +1,2200 @@
+[
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open notepad",
+        "kind":  "open_app|open_site",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "quit notepad",
+        "kind":  "close_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "notepad open cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "notepad moseyi",
+        "kind":  "close_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "notepad kholo",
+        "kind":  "open_app|open_site",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "notepad band kar do",
+        "kind":  "close_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "launch calculator",
+        "kind":  "open_app|open_site",
+        "name":  "calc"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the calculator window",
+        "kind":  "close_app",
+        "name":  "calc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "calculator teruvu",
+        "kind":  "open_app|open_site",
+        "name":  "calc"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "calculator close cheyandi",
+        "kind":  "close_app",
+        "name":  "calc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "calculator khol do",
+        "kind":  "open_app|open_site",
+        "name":  "calc"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "calculator close karo",
+        "kind":  "close_app",
+        "name":  "calc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "can you open paint",
+        "kind":  "open_app|open_site",
+        "name":  "paint"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "shut paint",
+        "kind":  "close_app",
+        "name":  "paint"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "paint open cheyandi",
+        "kind":  "open_app|open_site",
+        "name":  "paint"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "paint band cheyyi",
+        "kind":  "close_app",
+        "name":  "paint"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "paint chalu karo",
+        "kind":  "open_app|open_site",
+        "name":  "paint"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "paint bandh karo",
+        "kind":  "close_app",
+        "name":  "paint"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "start chrome please",
+        "kind":  "open_app|open_site",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close chrome",
+        "kind":  "close_app",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "chrome start cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "chrome close cheyyi",
+        "kind":  "close_app",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "chrome open karo",
+        "kind":  "open_app|open_site",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "chrome band karo",
+        "kind":  "close_app",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open edge",
+        "kind":  "open_app|open_site",
+        "name":  "edge"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "quit edge",
+        "kind":  "close_app",
+        "name":  "edge"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "edge open cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "edge"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "edge moseyi",
+        "kind":  "close_app",
+        "name":  "edge"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "edge kholo",
+        "kind":  "open_app|open_site",
+        "name":  "edge"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "edge band kar do",
+        "kind":  "close_app",
+        "name":  "edge"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "launch spotify",
+        "kind":  "open_app|open_site",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the spotify window",
+        "kind":  "close_app",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "spotify teruvu",
+        "kind":  "open_app|open_site",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "spotify close cheyandi",
+        "kind":  "close_app",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "spotify khol do",
+        "kind":  "open_app|open_site",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "spotify close karo",
+        "kind":  "close_app",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "can you open whatsapp",
+        "kind":  "open_app|open_site",
+        "name":  "whatsapp"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "shut whatsapp",
+        "kind":  "close_app",
+        "name":  "whatsapp"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "whatsapp open cheyandi",
+        "kind":  "open_app|open_site",
+        "name":  "whatsapp"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "whatsapp band cheyyi",
+        "kind":  "close_app",
+        "name":  "whatsapp"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "whatsapp chalu karo",
+        "kind":  "open_app|open_site",
+        "name":  "whatsapp"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "whatsapp bandh karo",
+        "kind":  "close_app",
+        "name":  "whatsapp"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "start settings please",
+        "kind":  "open_app|open_site",
+        "name":  "settings"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close settings",
+        "kind":  "close_app",
+        "name":  "settings"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "settings start cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "settings"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "settings close cheyyi",
+        "kind":  "close_app",
+        "name":  "settings"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "settings open karo",
+        "kind":  "open_app|open_site",
+        "name":  "settings"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "settings band karo",
+        "kind":  "close_app",
+        "name":  "settings"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open file explorer",
+        "kind":  "open_app|open_site",
+        "name":  "explorer"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "quit file explorer",
+        "kind":  "close_app",
+        "name":  "explorer"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "file explorer open cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "explorer"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "file explorer moseyi",
+        "kind":  "close_app",
+        "name":  "explorer"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "file explorer kholo",
+        "kind":  "open_app|open_site",
+        "name":  "explorer"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "file explorer band kar do",
+        "kind":  "close_app",
+        "name":  "explorer"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "launch task manager",
+        "kind":  "open_app|open_site",
+        "name":  "task manager"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the task manager window",
+        "kind":  "close_app",
+        "name":  "task manager"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "task manager teruvu",
+        "kind":  "open_app|open_site",
+        "name":  "task manager"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "task manager close cheyandi",
+        "kind":  "close_app",
+        "name":  "task manager"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "task manager khol do",
+        "kind":  "open_app|open_site",
+        "name":  "task manager"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "task manager close karo",
+        "kind":  "close_app",
+        "name":  "task manager"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "can you open word",
+        "kind":  "open_app|open_site",
+        "name":  "word"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "shut word",
+        "kind":  "close_app",
+        "name":  "word"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "word open cheyandi",
+        "kind":  "open_app|open_site",
+        "name":  "word"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "word band cheyyi",
+        "kind":  "close_app",
+        "name":  "word"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "word chalu karo",
+        "kind":  "open_app|open_site",
+        "name":  "word"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "word bandh karo",
+        "kind":  "close_app",
+        "name":  "word"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "start excel please",
+        "kind":  "open_app|open_site",
+        "name":  "excel"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close excel",
+        "kind":  "close_app",
+        "name":  "excel"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "excel start cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "excel"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "excel close cheyyi",
+        "kind":  "close_app",
+        "name":  "excel"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "excel open karo",
+        "kind":  "open_app|open_site",
+        "name":  "excel"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "excel band karo",
+        "kind":  "close_app",
+        "name":  "excel"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open powerpoint",
+        "kind":  "open_app|open_site",
+        "name":  "powerpoint"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "quit powerpoint",
+        "kind":  "close_app",
+        "name":  "powerpoint"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "powerpoint open cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "powerpoint"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "powerpoint moseyi",
+        "kind":  "close_app",
+        "name":  "powerpoint"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "powerpoint kholo",
+        "kind":  "open_app|open_site",
+        "name":  "powerpoint"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "powerpoint band kar do",
+        "kind":  "close_app",
+        "name":  "powerpoint"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "launch vs code",
+        "kind":  "open_app|open_site",
+        "name":  "code"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the vs code window",
+        "kind":  "close_app",
+        "name":  "code"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "vs code teruvu",
+        "kind":  "open_app|open_site",
+        "name":  "code"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "vs code close cheyandi",
+        "kind":  "close_app",
+        "name":  "code"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "vs code khol do",
+        "kind":  "open_app|open_site",
+        "name":  "code"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "vs code close karo",
+        "kind":  "close_app",
+        "name":  "code"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "can you open command prompt",
+        "kind":  "open_app|open_site",
+        "name":  "command prompt|cmd"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "shut command prompt",
+        "kind":  "close_app",
+        "name":  "command prompt|cmd"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "command prompt open cheyandi",
+        "kind":  "open_app|open_site",
+        "name":  "command prompt|cmd"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "command prompt band cheyyi",
+        "kind":  "close_app",
+        "name":  "command prompt|cmd"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "command prompt chalu karo",
+        "kind":  "open_app|open_site",
+        "name":  "command prompt|cmd"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "command prompt bandh karo",
+        "kind":  "close_app",
+        "name":  "command prompt|cmd"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "start camera please",
+        "kind":  "open_app|open_site",
+        "name":  "camera"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close camera",
+        "kind":  "close_app",
+        "name":  "camera"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "camera start cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "camera"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "camera close cheyyi",
+        "kind":  "close_app",
+        "name":  "camera"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "camera open karo",
+        "kind":  "open_app|open_site",
+        "name":  "camera"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "camera band karo",
+        "kind":  "close_app",
+        "name":  "camera"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open clock",
+        "kind":  "open_app|open_site",
+        "name":  "clock"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "quit clock",
+        "kind":  "close_app",
+        "name":  "clock"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "clock open cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "clock"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "clock moseyi",
+        "kind":  "close_app",
+        "name":  "clock"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "clock kholo",
+        "kind":  "open_app|open_site",
+        "name":  "clock"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "clock band kar do",
+        "kind":  "close_app",
+        "name":  "clock"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "launch snipping tool",
+        "kind":  "open_app|open_site",
+        "name":  "snipping"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the snipping tool window",
+        "kind":  "close_app",
+        "name":  "snipping"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "snipping tool teruvu",
+        "kind":  "open_app|open_site",
+        "name":  "snipping"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "snipping tool close cheyandi",
+        "kind":  "close_app",
+        "name":  "snipping"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "snipping tool khol do",
+        "kind":  "open_app|open_site",
+        "name":  "snipping"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "snipping tool close karo",
+        "kind":  "close_app",
+        "name":  "snipping"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "can you open telegram",
+        "kind":  "open_app|open_site",
+        "name":  "telegram"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "shut telegram",
+        "kind":  "close_app",
+        "name":  "telegram"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "telegram open cheyandi",
+        "kind":  "open_app|open_site",
+        "name":  "telegram"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "telegram band cheyyi",
+        "kind":  "close_app",
+        "name":  "telegram"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "telegram chalu karo",
+        "kind":  "open_app|open_site",
+        "name":  "telegram"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "telegram bandh karo",
+        "kind":  "close_app",
+        "name":  "telegram"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "start discord please",
+        "kind":  "open_app|open_site",
+        "name":  "discord"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close discord",
+        "kind":  "close_app",
+        "name":  "discord"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "discord start cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "discord"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "discord close cheyyi",
+        "kind":  "close_app",
+        "name":  "discord"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "discord open karo",
+        "kind":  "open_app|open_site",
+        "name":  "discord"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "discord band karo",
+        "kind":  "close_app",
+        "name":  "discord"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open vlc",
+        "kind":  "open_app|open_site",
+        "name":  "vlc"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "quit vlc",
+        "kind":  "close_app",
+        "name":  "vlc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "vlc open cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "vlc"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "vlc moseyi",
+        "kind":  "close_app",
+        "name":  "vlc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "vlc kholo",
+        "kind":  "open_app|open_site",
+        "name":  "vlc"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "vlc band kar do",
+        "kind":  "close_app",
+        "name":  "vlc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "launch zoom",
+        "kind":  "open_app|open_site",
+        "name":  "zoom"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the zoom window",
+        "kind":  "close_app",
+        "name":  "zoom"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "zoom teruvu",
+        "kind":  "open_app|open_site",
+        "name":  "zoom"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "zoom close cheyandi",
+        "kind":  "close_app",
+        "name":  "zoom"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "zoom khol do",
+        "kind":  "open_app|open_site",
+        "name":  "zoom"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "zoom close karo",
+        "kind":  "close_app",
+        "name":  "zoom"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "can you open teams",
+        "kind":  "open_app|open_site",
+        "name":  "teams"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "shut teams",
+        "kind":  "close_app",
+        "name":  "teams"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "teams open cheyandi",
+        "kind":  "open_app|open_site",
+        "name":  "teams"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "teams band cheyyi",
+        "kind":  "close_app",
+        "name":  "teams"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "teams chalu karo",
+        "kind":  "open_app|open_site",
+        "name":  "teams"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "teams bandh karo",
+        "kind":  "close_app",
+        "name":  "teams"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "start outlook please",
+        "kind":  "open_app|open_site",
+        "name":  "outlook"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close outlook",
+        "kind":  "close_app",
+        "name":  "outlook"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "outlook start cheyyi",
+        "kind":  "open_app|open_site",
+        "name":  "outlook"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "outlook close cheyyi",
+        "kind":  "close_app",
+        "name":  "outlook"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "outlook open karo",
+        "kind":  "open_app|open_site",
+        "name":  "outlook"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "outlook band karo",
+        "kind":  "close_app",
+        "name":  "outlook"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open photos",
+        "kind":  "open_app|open_site|action:open_folder",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "quit photos",
+        "kind":  "close_app",
+        "name":  "photos"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "photos open cheyyi",
+        "kind":  "open_app|open_site|action:open_folder",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "photos moseyi",
+        "kind":  "close_app",
+        "name":  "photos"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "photos kholo",
+        "kind":  "open_app|open_site|action:open_folder",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "photos band kar do",
+        "kind":  "close_app",
+        "name":  "photos"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "launch terminal",
+        "kind":  "open_app|open_site",
+        "name":  "terminal"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the terminal window",
+        "kind":  "close_app",
+        "name":  "terminal"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "terminal teruvu",
+        "kind":  "open_app|open_site",
+        "name":  "terminal"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "terminal close cheyandi",
+        "kind":  "close_app",
+        "name":  "terminal"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "terminal khol do",
+        "kind":  "open_app|open_site",
+        "name":  "terminal"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "terminal close karo",
+        "kind":  "close_app",
+        "name":  "terminal"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open note pad",
+        "kind":  "open_app",
+        "name":  "notepad|note pad"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open calculater",
+        "kind":  "open_app",
+        "name":  "calc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open the calculator app",
+        "kind":  "open_app",
+        "name":  "calc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "calculator khol do bhai",
+        "kind":  "open_app",
+        "name":  "calc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open ms paint",
+        "kind":  "open_app",
+        "name":  "paint"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open google chrome",
+        "kind":  "open_app|open_site",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open microsoft word",
+        "kind":  "open_app",
+        "name":  "word"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open downloads folder",
+        "kind":  "open_app|action:open_folder",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "downloads folder open cheyyi",
+        "kind":  "open_app|action:open_folder",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "downloads folder kholo",
+        "kind":  "open_app|action:open_folder",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close all windows",
+        "kind":  "close_app|action:close_window",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close this window",
+        "kind":  "close_app",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "yeh window band karo",
+        "kind":  "close_app",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "ee window close cheyyi",
+        "kind":  "close_app",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the app",
+        "kind":  "close_app",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "exit notepad",
+        "kind":  "close_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open youtube",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open instagram",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open gmail",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "hi",
+        "say":  "youtube kholo",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "te",
+        "say":  "youtube open cheyyi",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "go to amazon",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open flipkart",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open irctc",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open bookmyshow",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open swiggy",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open zomato",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open makemytrip",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open uber",
+        "kind":  "open_site|open_app",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "hi",
+        "say":  "swiggy kholo",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "te",
+        "say":  "zomato open cheyyi",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "hi",
+        "say":  "bookmyshow kholo",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open blinkit",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open zepto",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open myntra",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open ola",
+        "kind":  "open_site|open_app",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open redbus",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open netflix",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "search",
+        "lang":  "en",
+        "say":  "search headphones on amazon",
+        "kind":  "search",
+        "name":  "headphones"
+    },
+    {
+        "cat":  "search",
+        "lang":  "hi",
+        "say":  "amazon pe headphones dhundo",
+        "kind":  "search",
+        "name":  "headphones"
+    },
+    {
+        "cat":  "search",
+        "lang":  "te",
+        "say":  "amazon lo headphones search cheyyi",
+        "kind":  "search",
+        "name":  "headphones"
+    },
+    {
+        "cat":  "search",
+        "lang":  "en",
+        "say":  "search biryani near me on maps",
+        "kind":  "search",
+        "name":  "biryani"
+    },
+    {
+        "cat":  "search",
+        "lang":  "hi",
+        "say":  "flipkart par iphone dhundo",
+        "kind":  "search",
+        "name":  "iphone"
+    },
+    {
+        "cat":  "search",
+        "lang":  "en",
+        "say":  "find running shoes on flipkart",
+        "kind":  "search",
+        "name":  "shoes"
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "book two movie tickets for saturday evening",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "hi",
+        "say":  "shanivaar ke liye do movie ticket book karo",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "te",
+        "say":  "saturday ki rendu movie tickets book cheyyi",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "book a train ticket from hyderabad to delhi tomorrow",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "book a cab to the airport",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "hi",
+        "say":  "ek cab book karo airport ke liye",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "book a table for four at eight tonight",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "find me a hotel in goa for two nights",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "book a flight to mumbai on friday",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "te",
+        "say":  "repu train ticket book cheyyi",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "order a veg biryani on swiggy",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "hi",
+        "say":  "swiggy se biryani order karo",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "te",
+        "say":  "zomato lo pizza order cheyyi",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "order groceries from blinkit milk bread eggs",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "hi",
+        "say":  "amazon se boat airdopes order kar do",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "add the first one to my cart",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "reorder my last order",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "buy a phone charger on amazon",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "te",
+        "say":  "amazon lo charger kono",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "order a pizza",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "tab",
+        "lang":  "en",
+        "say":  "close this tab",
+        "kind":  "action:close_window|close_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "tab",
+        "lang":  "en",
+        "say":  "new tab",
+        "kind":  "action:browser_new_tab|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "tab",
+        "lang":  "hi",
+        "say":  "yeh tab band karo",
+        "kind":  "close_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "tab",
+        "lang":  "te",
+        "say":  "ee tab close cheyyi",
+        "kind":  "close_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "tab",
+        "lang":  "en",
+        "say":  "go back",
+        "kind":  "brain|action:browser_back|media",
+        "name":  ""
+    },
+    {
+        "cat":  "tab",
+        "lang":  "en",
+        "say":  "scroll down",
+        "kind":  "brain|action:scroll",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "notepad ni open cheyyi",
+        "kind":  "open_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "calculator ni teruvu",
+        "kind":  "open_app",
+        "name":  "calc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "chrome ni open cheyandi",
+        "kind":  "open_app|open_site",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "spotify open chey bava",
+        "kind":  "open_app",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "settings open cheyyi anna",
+        "kind":  "open_app",
+        "name":  "settings"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "te",
+        "say":  "whatsapp ostunda open cheyyi",
+        "kind":  "open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "notepad ni close cheyyi",
+        "kind":  "close_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "chrome ni moseyi",
+        "kind":  "close_app",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "spotify band cheyyi bava",
+        "kind":  "close_app",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "te",
+        "say":  "paint ni close chey",
+        "kind":  "close_app",
+        "name":  "paint"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "bhai notepad kholo",
+        "kind":  "open_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "zara calculator khol dena",
+        "kind":  "open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "chrome chalu kar do",
+        "kind":  "open_app|open_site",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "hi",
+        "say":  "mujhe spotify kholna hai",
+        "kind":  "open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "chrome ko band karo",
+        "kind":  "close_app|brain",
+        "name":  "chrome"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "notepad band kar de",
+        "kind":  "close_app|brain",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "spotify band kar do bhai",
+        "kind":  "close_app",
+        "name":  "spotify"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "hi",
+        "say":  "paint hata do",
+        "kind":  "close_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "hey sammy open notepad",
+        "kind":  "open_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open up notepad",
+        "kind":  "open_app",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "could you please open the calculator",
+        "kind":  "open_app",
+        "name":  "calc"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "i want to open spotify",
+        "kind":  "open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open whats app",
+        "kind":  "open_app",
+        "name":  "whatsapp"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open whatsup",
+        "kind":  "open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open what sapp",
+        "kind":  "open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open file manager",
+        "kind":  "open_app",
+        "name":  "file manager|explorer"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open my computer",
+        "kind":  "open_app|action:open_folder|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open control panel",
+        "kind":  "open_app",
+        "name":  "control"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open device manager",
+        "kind":  "open_app",
+        "name":  "device"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open bluetooth settings",
+        "kind":  "open_app|brain|action:bluetooth_status",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open display settings",
+        "kind":  "open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open wifi settings",
+        "kind":  "open_app|brain|action:wifi_status",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close everything",
+        "kind":  "close_app|brain|action:close_window",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close chrome and notepad",
+        "kind":  "close_app|chain|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "kill notepad",
+        "kind":  "close_app|brain",
+        "name":  "notepad"
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "end task chrome",
+        "kind":  "close_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close the youtube tab",
+        "kind":  "close_app|brain|action:close_window",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "close this app",
+        "kind":  "close_app",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "minimize all windows",
+        "kind":  "action:minimize_all|brain|action:show_desktop",
+        "name":  ""
+    },
+    {
+        "cat":  "close_app",
+        "lang":  "en",
+        "say":  "show desktop",
+        "kind":  "action:show_desktop|brain|action:minimize_all",
+        "name":  ""
+    },
+    {
+        "cat":  "chain",
+        "lang":  "en",
+        "say":  "open notepad and type hello",
+        "kind":  "chain|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "chain",
+        "lang":  "en",
+        "say":  "close notepad and open calculator",
+        "kind":  "chain|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "chain",
+        "lang":  "hi",
+        "say":  "notepad kholo aur calculator bhi kholo",
+        "kind":  "chain|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "chain",
+        "lang":  "te",
+        "say":  "notepad open cheyyi mariyu calculator open cheyyi",
+        "kind":  "chain|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "chain",
+        "lang":  "en",
+        "say":  "open chrome and go to youtube",
+        "kind":  "chain|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "chain",
+        "lang":  "en",
+        "say":  "open youtube and search lofi",
+        "kind":  "search|chain|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "chain",
+        "lang":  "hi",
+        "say":  "swiggy kholo aur biryani dhundo",
+        "kind":  "chain|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "go to amazon dot in",
+        "kind":  "open_site|brain|open_app",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open amazon.in",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open youtube.com",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open google maps",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open my gmail",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open linkedin",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open whatsapp web",
+        "kind":  "open_site|open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open chat gpt",
+        "kind":  "open_site|open_app|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open book my show",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "te",
+        "say":  "irctc open cheyyi",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "hi",
+        "say":  "makemytrip kholo",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "te",
+        "say":  "redbus open cheyyi",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "hi",
+        "say":  "blinkit chalu karo",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open amazon prime",
+        "kind":  "open_site|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open hotstar",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "open_site",
+        "lang":  "en",
+        "say":  "open jio cinema",
+        "kind":  "open_site",
+        "name":  ""
+    },
+    {
+        "cat":  "search",
+        "lang":  "en",
+        "say":  "search for samsung s24 on amazon",
+        "kind":  "search",
+        "name":  "samsung"
+    },
+    {
+        "cat":  "search",
+        "lang":  "en",
+        "say":  "look up laptop under fifty thousand on flipkart",
+        "kind":  "search",
+        "name":  "laptop"
+    },
+    {
+        "cat":  "search",
+        "lang":  "hi",
+        "say":  "flipkart pe running shoes dhundo",
+        "kind":  "search",
+        "name":  "shoes"
+    },
+    {
+        "cat":  "search",
+        "lang":  "te",
+        "say":  "flipkart lo shoes search cheyyi",
+        "kind":  "search",
+        "name":  "shoes"
+    },
+    {
+        "cat":  "search",
+        "lang":  "en",
+        "say":  "google best biryani in hyderabad",
+        "kind":  "search",
+        "name":  "biryani"
+    },
+    {
+        "cat":  "search",
+        "lang":  "en",
+        "say":  "search restaurants near me",
+        "kind":  "search",
+        "name":  "restaurants"
+    },
+    {
+        "cat":  "search",
+        "lang":  "en",
+        "say":  "show me flights to goa",
+        "kind":  "search|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "search",
+        "lang":  "hi",
+        "say":  "hyderabad se delhi ki train dhundo",
+        "kind":  "search|brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "get me tickets for the new movie tonight",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "hi",
+        "say":  "kal ke liye bus ticket book kar do",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "te",
+        "say":  "repu cab book cheyyi airport ki",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "reserve a table at paradise biryani",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "book an appointment with a dentist",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "booking",
+        "lang":  "en",
+        "say":  "schedule a doctor appointment tomorrow",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "order two pizzas from dominos",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "hi",
+        "say":  "zepto se doodh aur bread mangao",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "te",
+        "say":  "blinkit lo pallu order cheyyi",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "add milk to my zepto cart",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "checkout my cart",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "cat":  "ordering",
+        "lang":  "en",
+        "say":  "track my amazon order",
+        "kind":  "brain",
+        "name":  ""
+    },
+    {
+        "lang":  "en",
+        "name":  ".*",
+        "cat":  "chain",
+        "say":  "open instagram and open reels",
+        "kind":  "brain"
+    },
+    {
+        "lang":  "en",
+        "name":  ".*",
+        "cat":  "chain",
+        "say":  "Could you please open Instagram and open for me the reads and scroll one by one",
+        "kind":  "brain"
+    },
+    {
+        "lang":  "en",
+        "name":  ".*",
+        "cat":  "chain",
+        "say":  "open youtube and open shorts",
+        "kind":  "brain"
+    },
+    {
+        "lang":  "en",
+        "name":  ".*",
+        "cat":  "chain",
+        "say":  "open amazon and open my orders",
+        "kind":  "brain"
+    },
+    {
+        "cat":  "open_app",
+        "lang":  "en",
+        "say":  "open for me notepad",
+        "kind":  "open_app",
+        "name":  "notepad"
+    }
+]

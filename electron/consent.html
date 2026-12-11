@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to Sammy</title>
+<style>
+  :root { --bg:#07060b; --card:#12101b; --line:#262236; --text:#ece9f6; --mute:#9d97b4; --acc:#8b7bff; --on:#3ddc97; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:600px; margin:0 auto; padding:28px 24px 110px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lead { color:var(--mute); margin:0 0 20px; }
+  h2 { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--mute); margin:24px 0 8px; font-weight:600; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 16px; }
+  .card ul { margin:10px 0; padding-left:18px; } .card li { margin:4px 0; }
+  .row { display:flex; align-items:flex-start; gap:14px; padding:12px 0; border-bottom:1px solid var(--line); }
+  .row:last-child { border-bottom:0; }
+  .row .t { flex:1; } .row .t b { display:block; font-weight:600; } .row .t span { color:var(--mute); font-size:13px; }
+  .sw { position:relative; width:42px; height:24px; flex:none; margin-top:2px; }
+  .sw input { position:absolute; inset:0; opacity:0; width:100%; height:100%; margin:0; cursor:pointer; z-index:1; }
+  .sw i { position:absolute; inset:0; background:#2b2740; border-radius:12px; transition:background .15s; }
+  .sw i::after { content:""; position:absolute; top:3px; left:3px; width:18px; height:18px; border-radius:50%; background:#cfcbe0; transition:transform .15s; }
+  .sw input:checked + i { background:var(--on); } .sw input:checked + i::after { transform:translateX(18px); background:#06140d; }
+  .sw input:focus-visible + i { outline:2px solid var(--acc); outline-offset:2px; }
+  .never { color:var(--mute); font-size:13px; margin:10px 0 0; }
+  footer { position:fixed; left:0; right:0; bottom:0; background:linear-gradient(transparent,var(--bg) 35%); padding:26px 24px 18px; }
+  footer div { max-width:600px; margin:0 auto; display:flex; gap:10px; justify-content:flex-end; align-items:center; }
+  footer small { color:var(--mute); margin-right:auto; font-size:12px; }
+  button { font:inherit; border-radius:9px; padding:9px 16px; border:1px solid var(--line); background:var(--card); color:var(--text); cursor:pointer; }
+  button.primary { background:var(--acc); border-color:var(--acc); color:#0b0818; font-weight:600; }
+  button:focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Before Sammy starts</h1>
+  <p class="lead">Sammy runs on your PC. Everything below is <b>off</b> until you turn it on, and you can change any of it later.</p>
+
+  <h2>What Sammy can see and do</h2>
+  <div class="card">
+    <ul>
+      <li>See your screen and windows when you ask it to, and open apps, click and type for you.</li>
+      <li>Control the Sammy Browser, and your own Chrome/Edge if you install the Companion extension.</li>
+      <li>It asks you first before anything that sends, buys, deletes or posts. It never types your passwords.</li>
+    </ul>
+  </div>
+
+  <h2>What Sammy may learn about you (each stays on this PC)</h2>
+  <div class="card" id="sources"></div>
+  <p class="never">Turning a switch off later deletes what it had collected.</p>
+
+  <h2>Voice and startup</h2>
+  <div class="card">
+    <label class="row"><div class="t"><b>Listen for “Hey Sammy”</b><span>The microphone stays closed until you say yes. The tray dot is green only while it is really open; you can pause it from the tray.</span></div><span class="sw"><input type="checkbox" id="listen"><i></i></span></label>
+    <label class="row"><div class="t"><b>Start Sammy with Windows</b><span>Opens quietly in the tray when you sign in.</span></div><span class="sw"><input type="checkbox" id="startup"><i></i></span></label>
+  </div>
+</main>
+<footer><div>
+  <small>Reopen this from the Sammy tray menu any time.</small>
+  <button id="off">Keep everything off</button>
+  <button id="save" class="primary">Save my choices</button>
+</div></footer>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const NAMES = { activity: 'Which app I am using', history: 'Browsing history', memory: 'Things I tell Sammy about me', lessons: 'Learning from corrections' };
+  let ids = [];
+  sammyConsent.get().then((m) => {
+    ids = m.sources.map((s) => s.id);
+    $('sources').innerHTML = m.sources.map((s) => `<label class="row"><div class="t"><b></b><span></span></div><span class="sw"><input type="checkbox" data-id="${s.id}"><i></i></span></label>`).join('');
+    $('sources').querySelectorAll('.row').forEach((row, i) => {
+      const s = m.sources[i];
+      row.querySelector('b').textContent = NAMES[s.id] || s.id;
+      row.querySelector('span').textContent = s.text.charAt(0).toUpperCase() + s.text.slice(1) + '.';
+      row.querySelector('input').checked = s.on;
+    });
+    $('listen').checked = m.listen; $('startup').checked = m.startWithWindows;
+  });
+  const send = (allOff) => {
+    const sources = {}; ids.forEach((id) => { sources[id] = !allOff && document.querySelector(`[data-id="${id}"]`).checked; });
+    return sammyConsent.save({ sources, listen: !allOff && $('listen').checked, startWithWindows: !allOff && $('startup').checked });
+  };
+  $('save').onclick = () => send(false);
+  $('off').onclick = () => send(true);
+</script>
+</body>
+</html>

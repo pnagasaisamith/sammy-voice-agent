@@ -1,0 +1,11 @@
+﻿for (const k of Object.keys(process.env)) if (/^(GROK_API_KEY|GROQ|GEMINI|OPENROUTER|ANTHROPIC|OPENAI|DEEPSEEK)/i.test(k)) delete process.env[k];
+process.env.SAMMY_DATA_DIR = (await import('os')).tmpdir() + '/sammy-byok-test-' + Date.now();
+const { structuredAvailable, structuredAvailableFor } = await import('../../agent/v3/llm.js');
+const { addUserKeys } = await import('../../agent/v3/userKeys.js');
+const K = 'byok-test-user';
+const before = { env: structuredAvailable(), user: await structuredAvailableFor(K) };
+const r = await addUserKeys(K, 'groq', 'gsk_' + 'a'.repeat(52));
+const after = await structuredAvailableFor(K);
+console.log(JSON.stringify({ before, added: r.added, afterAddingOwnKey: after }));
+console.log(!before.env && !before.user && r.added === 1 && after ? 'PASS  a user with only their OWN key is recognised (was refused before the fix)' : 'FAIL');
+process.exit(0);

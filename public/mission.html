@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sammy · Mission Console</title>
+<!--
+  MISSION CONSOLE (directive §17).
+
+  Every state shown here is emitted by the real mission loop. There is no
+  "thinking…" animation that is not backed by an actual state change, and no
+  progress bar that advances on a timer. If Sammy is verifying, this says
+  verifying because agent/v3/mission.js emitted VERIFYING.
+
+  Verification is rendered honestly in three states, never two:
+    verified    re-observed and matched intent
+    unverified  re-observed and did NOT match
+    unknown     no reliable way to check — shown as unknown, never as success
+-->
+<style>
+  :root{
+    --bg:#0b0d10; --panel:#12161b; --line:#232a33; --ink:#e8edf4; --muted:#8b97a6;
+    --ok:#3fb950; --warn:#d29922; --bad:#f85149; --accent:#58a6ff; --unknown:#6e7681;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+  header{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  h1{font-size:17px;margin:0;font-weight:650;letter-spacing:.2px}
+  .pill{font-size:11px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .pill.on{color:var(--ok);border-color:#1c3b23;background:#0f1f14}
+  .pill.off{color:var(--bad);border-color:#3d1d1d;background:#1f1010}
+  main{max-width:1000px;margin:0 auto;padding:22px}
+  .row{display:flex;gap:10px}
+  input[type=text]{flex:1;background:var(--panel);border:1px solid var(--line);color:var(--ink);
+       padding:13px 15px;border-radius:9px;font-size:15px;outline:none}
+  input[type=text]:focus{border-color:var(--accent)}
+  button{background:var(--accent);color:#04101f;border:0;padding:13px 20px;border-radius:9px;
+       font-weight:650;cursor:pointer;font-size:15px}
+  button.ghost{background:transparent;color:var(--bad);border:1px solid #3d1d1d}
+  button:disabled{opacity:.4;cursor:not-allowed}
+  .examples{margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+  .examples button{background:var(--panel);color:var(--muted);border:1px solid var(--line);
+       font-size:12.5px;padding:7px 11px;font-weight:500}
+  .state{margin:22px 0 10px;display:flex;align-items:center;gap:11px;font-size:14px}
+  .dot{width:9px;height:9px;border-radius:99px;background:var(--accent)}
+  .dot.live{animation:p 1.1s ease-in-out infinite}
+  @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+  .steps{border:1px solid var(--line);border-radius:11px;overflow:hidden}
+  .step{padding:13px 16px;border-bottom:1px solid var(--line);display:flex;gap:13px;align-items:flex-start}
+  .step:last-child{border-bottom:0}
+  .badge{font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:5px;white-space:nowrap;margin-top:1px}
+  .b-ok{background:#0f2716;color:var(--ok)} .b-bad{background:#2a1212;color:var(--bad)}
+  .b-unk{background:#1c2128;color:var(--unknown)} .b-warn{background:#2b2310;color:var(--warn)}
+  .step .body{flex:1;min-width:0}
+  .tool{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:13px;color:var(--accent)}
+  .ev{color:var(--muted);font-size:12.5px;margin-top:3px;word-break:break-word}
+  .ms{color:var(--unknown);font-size:11.5px;white-space:nowrap}
+  .report{margin-top:20px;padding:17px;border-radius:11px;border:1px solid var(--line);background:var(--panel)}
+  .report h3{margin:0 0 9px;font-size:13px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted)}
+  .report.good{border-color:#1c3b23} .report.bad{border-color:#3d1d1d}
+  .meta{margin-top:14px;color:var(--unknown);font-size:12px;display:flex;gap:16px;flex-wrap:wrap}
+  .empty{color:var(--unknown);padding:26px;text-align:center;border:1px dashed var(--line);border-radius:11px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sammy · Mission Console</h1>
+  <span class="pill" id="p-browser">browser …</span>
+  <span class="pill" id="p-model">model …</span>
+  <span class="pill" id="p-headroom">headroom …</span>
+</header>
+
+<main>
+  <div class="row">
+    <input type="text" id="goal" placeholder="Give Sammy a goal…"
+           value="Find the best NPTEL course for learning AI agents, compare the top options, and open the best one.">
+    <button id="run">Run</button>
+    <button id="stop" class="ghost" disabled>Stop</button>
+  </div>
+  <div class="examples" id="examples"></div>
+
+  <div class="state" id="state" hidden>
+    <span class="dot live" id="dot"></span><span id="state-text">starting…</span>
+  </div>
+
+  <div id="steps-wrap" hidden><div class="steps" id="steps"></div></div>
+  <div class="empty" id="empty">No mission running. Sammy will show every step, and whether it could verify it.</div>
+  <div id="report"></div>
+</main>
+
+<script src="/mission.js"></script>
+</body>
+</html>

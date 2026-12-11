@@ -1,0 +1,7 @@
+{
+  "_about": "Cheap first-pass cues that the user may be TEACHING Sammy something (Blueprint Phase 13). They only decide whether to spend one small model call; the model decides what, if anything, was taught. Data, not code: add a language or phrasing here, never an if-statement in userRules.js. Lowercase.",
+  "defines": ["means", "mean", "meaning", "meant", "matlab", "ka matlab", "ante", "ardham", "i mean", "refers to", "is called", "stands for", "i call", "what i call", "call it", "known as"],
+  "when": ["when i say", "when i ask", "when i tell", "whenever i say", "if i say", "if i ask", "jab main", "jab bhi main", "nenu", "when i type"],
+  "standing": ["always", "never", "from now on", "every time", "every single time", "dont ever", "don't ever", "do not ever", "hamesha", "kabhi nahi", "kabhi mat", "ellapudu", "eppudu", "ippati nundi", "remember that", "remember this", "going forward"],
+  "correction": ["no", "nah", "nope", "not that", "not this", "wrong", "i told you", "i said", "i already told", "galat", "nahi", "kaadu", "thappu", "other way", "not like that", "that is not", "thats not", "that's not", "again"]
+}

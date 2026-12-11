@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sammy HUD</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/sammy-cards.css?v=4">
+<link rel="stylesheet" href="/hud.css?v=4">
+</head>
+<body>
+<!-- public/hud.html: the voice HUD. Shown by electron/glow.mjs in a click-through, never-focused window at the bottom of the
+     screen while Sammy hears, thinks and answers. State comes from GET /api/v3/hud (pushed in by the shell via window.hud()).
+     /hud.html?demo cycles every card with sample data; ?demo=N shows one. All outside text is set with textContent. -->
+<div class="stage">
+  <section class="hud" id="hud" data-phase="idle" aria-live="polite">
+    <header class="head">
+      <div class="orb" id="orb"><span class="core"></span><span class="ring"></span></div>
+      <div class="said">
+        <div class="status"><span class="dot"></span><span id="phase">Listening</span></div>
+        <div class="heard" id="heard"></div>
+      </div>
+      <div class="ms" id="ms"></div>
+    </header>
+    <div class="wave" id="wave" aria-hidden="true"></div>
+    <div class="body sc" id="body"></div>
+    <p class="reply" id="reply"></p>
+  </section>
+</div>
+<script src="/sammy-cards.js?v=4"></script>
+<script src="/hud.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+﻿import WebSocket from 'ws';
+const list = await (await fetch('http://127.0.0.1:9222/json/list')).json();
+const s = list.find(t => t.url.includes('browser-shell.html'));
+const ws = new WebSocket(s.webSocketDebuggerUrl); await new Promise(r => ws.on('open', r)); let id = 0; const p = new Map(); ws.on('message', m => { const d = JSON.parse(m); if (p.has(d.id)) { p.get(d.id)(d); p.delete(d.id); } });
+const send = (method, params = {}) => new Promise(r => { const i = ++id; p.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
+const ev = async (e) => (await send('Runtime.evaluate', { expression: e, awaitPromise: true, returnByValue: true })).result?.result?.value;
+const key = async (k, code, vk) => { for (const type of ['keyDown', 'keyUp']) await send('Input.dispatchKeyEvent', { type, key: k, code, windowsVirtualKeyCode: vk }); await new Promise(r => setTimeout(r, 250)); };
+await ev(`window.shell.newTab('https://example.com')`); await new Promise(r => setTimeout(r, 2500));
+await ev(`document.querySelector('.tab[aria-selected="true"]').focus()`);
+const info = () => ev(`JSON.stringify({ focus: document.activeElement.className + ' ' + (document.activeElement.getAttribute('aria-label')||'').slice(0,30), tabs: [...document.querySelectorAll('.tab')].map(t => t.tabIndex + (t.getAttribute('aria-selected')==='true'?'*':'')).join(','), role: document.querySelector('.tab').getAttribute('role') })`);
+console.log('start      ', await info());
+await key('ArrowLeft', 'ArrowLeft', 37); console.log('ArrowLeft  ', await info());
+await key('ArrowRight', 'ArrowRight', 39); console.log('ArrowRight ', await info());
+await ev(`document.getElementById('log').focus()`); console.log('log focus  ', await ev(`document.activeElement.id + ' role=' + document.activeElement.getAttribute('role')`));
+const st = await ev(`window.shell.state()`); const ex = st.tabs.find(t => /example/.test(t.url));
+await ev(`document.querySelector('.tab[aria-selected="true"]').focus()`); await key('Delete', 'Delete', 46);
+console.log('after Delete:', (await ev(`window.shell.state()`)).tabs.map(t => t.url.replace(/^https?:\/\//,'').slice(0,28)).join(' | '));
+console.log('inline styles in shell html:', await ev(`document.querySelectorAll('[style]').length`));
+process.exit(0);
+

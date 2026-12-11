@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sammy Assist</title>
+<link rel="stylesheet" href="/assist.css?v=1">
+</head>
+<body>
+<div class="card" id="card">
+  <header class="head">
+    <span class="mark" aria-hidden="true">S</span>
+    <span class="name">Sammy</span>
+    <span class="state" id="state"></span>
+    <button class="x" id="close" title="Hide (Esc)" aria-label="Hide">×</button>
+  </header>
+
+  <main class="body" id="body" aria-live="polite">
+    <div class="intro" id="intro">
+      <p><b>I can see your screen.</b></p>
+      <p>Ask me to <b>explain</b> what you're looking at, or tell me where you're stuck and I'll <b>do it</b> for you.</p>
+      <p class="tip">Shortcut anywhere: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd></p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <textarea id="input" rows="2" placeholder="Ask about your screen, or tell me what to do…" aria-label="Ask Sammy"></textarea>
+    <div class="actions">
+      <button class="btn" id="explain" title="Explain what's on screen">Explain this</button>
+      <button class="btn solid" id="doit" title="Do it on the screen for me">Do it</button>
+    </div>
+  </footer>
+</div>
+
+<div class="pill" id="pill" hidden>
+  <span class="dot"></span>
+  <span class="pill-t" id="pillText">Working…</span>
+  <button class="pill-b" id="pillStop" title="Stop">Stop</button>
+</div>
+
+<script src="/assist.js?v=1"></script>
+</body>
+</html>

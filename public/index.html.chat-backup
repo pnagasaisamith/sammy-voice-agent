@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sammy</title>
+<meta name="description" content="A personal AI computer agent.">
+<link rel="stylesheet" href="/sammy.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="mark" aria-hidden="true">S</div>
+    <div>
+      <h1>Sammy</h1>
+      <span>personal AI computer agent</span>
+    </div>
+  </div>
+  <div class="status-dots" id="status" aria-live="polite">
+    <span class="sdot" id="s-browser"><i></i><span>browser</span></span>
+    <span class="sdot" id="s-model"><i></i><span>model</span></span>
+    <span class="sdot" id="s-headroom"><i></i><span>compression</span></span>
+  </div>
+  <button class="iconbtn" id="theme" title="Switch theme" aria-label="Switch theme">◐</button>
+</header>
+
+<main>
+  <div class="thread" id="thread">
+    <div class="welcome" id="welcome">
+      <h2>What can I do for you?</h2>
+      <p>Tell me what you want in your own words. I'll work it out, use your browser
+         and computer to do it, and show you the evidence.</p>
+      <div class="suggestions" id="suggestions"></div>
+    </div>
+  </div>
+</main>
+
+<div class="composer-wrap">
+  <div class="composer">
+    <textarea id="input" rows="1" placeholder="Ask Sammy to do something…" autofocus></textarea>
+    <button class="primary" id="send">Send</button>
+    <button class="ghost danger" id="stop" hidden>Stop</button>
+  </div>
+  <div class="hint">Sammy shows what it actually verified. Destructive actions always ask first.</div>
+</div>
+
+<script src="/sammy.js"></script>
+</body>
+</html>

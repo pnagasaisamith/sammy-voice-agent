@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="carbon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Who's using Sammy?</title>
+<link rel="stylesheet" href="profiles.css">
+</head>
+<body>
+  <div class="atmos" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i><i class="a4"></i></div>
+  <a class="skip" href="#grid">Skip to profiles</a>
+  <span class="badge-preview" id="previewBadge" hidden>Preview mode - not saving</span>
+
+  <main>
+    <header class="head">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="mk-a" x="2" y="2" width="28" height="28" rx="9"/><circle class="mk-b" cx="16" cy="16" r="6.2"/><circle class="mk-c" cx="16" cy="16" r="2.6"/></svg>
+      <h1>Who's using Sammy?</h1>
+      <p class="sub">Each profile keeps its own tabs, logins, history and settings.</p>
+    </header>
+
+    <div class="banner" id="offlineBanner" role="alert" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.2v.1"/></svg>
+      <span>Open this page in Sammy Browser to change settings and switch profiles.</span>
+    </div>
+
+    <ul class="grid" id="grid" aria-label="Profiles"></ul>
+
+    <div class="actions">
+      <button class="guest" type="button" id="guestBtn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.5-5.4 7-5.4s6.2 1.8 7 5.4" stroke-dasharray="2.2 2.2"/></svg>
+        <span class="guest-t"><b>Browse as Guest</b><small>A temporary profile that leaves no trace when you close it.</small></span>
+      </button>
+      <div class="startup">
+        <label class="switch"><input type="checkbox" role="switch" id="startupSwitch" aria-labelledby="startupLabel"><span class="track" aria-hidden="true"></span></label>
+        <span id="startupLabel">Show on startup</span>
+      </div>
+    </div>
+
+    <p class="foot"><a href="settings.html" id="settingsLink">Settings</a></p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="profiles.js"></script>
+</body>
+</html>

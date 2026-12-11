@@ -1,0 +1,1 @@
+module.exports = function startServer() { const { fork } = require('child_process'); const child = fork('server.js', [], { detached: true, stdio: 'ignore' }); child.unref(); console.log('PID:', child.pid); };

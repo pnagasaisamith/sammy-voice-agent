@@ -1,0 +1,12 @@
+﻿import WebSocket from 'ws';
+const list = await (await fetch('http://127.0.0.1:9222/json/list')).json();
+const s = list.find(t => t.url.includes('browser-shell.html'));
+const ws = new WebSocket(s.webSocketDebuggerUrl); await new Promise(r => ws.on('open', r)); let id = 0; const p = new Map(); ws.on('message', m => { const d = JSON.parse(m); if (p.has(d.id)) { p.get(d.id)(d); p.delete(d.id); } });
+const ev = (e) => new Promise(r => { const i = ++id; p.set(i, r); ws.send(JSON.stringify({ id: i, method: 'Runtime.evaluate', params: { expression: e, awaitPromise: true, returnByValue: true } })); }).then(d => d.result?.result?.value ?? d.result?.exceptionDetails?.text);
+await ev(`window.shell.go('https://example.com')`); await new Promise(r => setTimeout(r, 2500));
+console.log('bookmark on:', await ev(`window.shell.bookmark()`), '| star pressed:', await new Promise(r => setTimeout(r, 300)).then(() => ev(`document.getElementById('star').getAttribute('aria-pressed')`)));
+console.log('suggest "exa":', JSON.stringify(await ev(`window.shell.suggest('exa')`)));
+console.log('bookmark off:', await ev(`window.shell.bookmark()`));
+console.log('history top:', JSON.stringify((await ev(`window.shell.history()`)).slice(0, 2).map(h => h.url)));
+await ev(`window.shell.go('http://localhost:8787/newtab.html')`);
+process.exit(0);

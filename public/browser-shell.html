@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sammy Browser</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="browser-shell.css">
+</head>
+<body>
+  <svg class="defs" width="0" height="0" aria-hidden="true">
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+    <symbol id="i-fwd" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+    <symbol id="i-reload" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 4v5h-5"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2-7z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+    <symbol id="i-dn" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.5-2-3.4-2.3.9a7 7 0 0 0-2-1.2L14.2 3h-4l-.4 2.6a7 7 0 0 0-2 1.2l-2.3-.9-2 3.4 2 1.5a7 7 0 0 0 0 2.4l-2 1.5 2 3.4 2.3-.9a7 7 0 0 0 2 1.2l.4 2.6h4l.4-2.6a7 7 0 0 0 2-1.2l2.3.9 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/></symbol>
+    <symbol id="i-rec" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></symbol>
+    <symbol id="i-mic2" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/><path d="M2 9v4M22 9v4" class="ears"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  </svg>
+
+  <div id="strip" aria-label="Tab strip"><div id="tabsList" role="tablist" aria-label="Open tabs">
+    <div class="brand" aria-hidden="true"><span class="dot"></span></div>
+    <div id="tabs"></div>
+    </div>
+    <button id="newtab" class="ico" title="New tab (Ctrl+T)" aria-label="New tab"><svg><use href="#i-plus"/></svg></button>
+  </div>
+  <div id="bar" role="toolbar" aria-label="Browser controls">
+    <button class="ico" id="back" title="Back (Alt+Left)" aria-label="Back"><svg><use href="#i-back"/></svg></button>
+    <button class="ico" id="fwd" title="Forward (Alt+Right)" aria-label="Forward"><svg><use href="#i-fwd"/></svg></button>
+    <button class="ico" id="reload" title="Reload (F5)" aria-label="Reload"><svg><use href="#i-reload"/></svg></button>
+    <button class="ico" id="home" title="Home" aria-label="Home"><svg><use href="#i-home"/></svg></button>
+    <div id="hud" class="hud" role="status" aria-live="polite" hidden></div>
+    <form id="addrForm">
+      <svg class="lead" id="addrIcon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="addr" list="sugg" spellcheck="false" autocomplete="off" aria-label="Address or search" placeholder="Search or type a web address">
+      <datalist id="sugg"></datalist>
+      <button type="button" class="ico sm" id="star" title="Bookmark this page (Ctrl+D)" aria-label="Bookmark this page" aria-pressed="false"><svg><use href="#i-star"/></svg></button>
+    </form>
+    <div id="findBox" hidden role="search" aria-label="Find in page">
+      <svg class="lead" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="findText" spellcheck="false" autocomplete="off" aria-label="Find in page" placeholder="Find in page">
+      <span id="findCount" aria-live="polite"></span>
+      <button class="ico sm" id="findPrev" title="Previous (Shift+Enter)" aria-label="Previous match"><svg><use href="#i-up"/></svg></button>
+      <button class="ico sm" id="findNext" title="Next (Enter)" aria-label="Next match"><svg><use href="#i-dn"/></svg></button>
+      <button class="ico sm" id="findClose" title="Close (Esc)" aria-label="Close find"><svg><use href="#i-stop"/></svg></button>
+    </div>
+    <button class="ico" id="shield" title="Ads and trackers blocked on this page" aria-label="Ad shield"><svg><use href="#i-shield"/></svg><span id="shieldN" class="badge" hidden></span></button>
+    <button class="ico" id="heyBtn" data-state="off" title="Hey Sammy is off — click to turn on voice" aria-label="Hey Sammy voice" aria-pressed="false"><svg><use href="#i-mic2"/></svg></button>
+    <button class="ico" id="teachBtn" title="Teach Sammy a task" aria-label="Teach Sammy a task" aria-pressed="false"><svg><use href="#i-rec"/></svg><span id="recDot" class="recdot" hidden></span></button>
+    <button class="ico" id="profBtn" title="Profiles" aria-label="Profiles"><span id="profInit" class="avatar">P</span></button>
+    <button class="ico" id="settingsBtn" title="Settings (Ctrl+,)" aria-label="Settings"><svg><use href="#i-gear"/></svg></button>
+    <button class="ico" id="schedBtn" title="Scheduled tasks" aria-label="Scheduled tasks"><svg><use href="#i-clock"/></svg></button>
+    <button class="ico" id="dlBtn" title="Downloads (Ctrl+J)" aria-label="Downloads"><svg><use href="#i-down"/></svg><span id="dlN" class="badge blue" hidden></span></button>
+    <button id="sammyBtn" title="Sammy (Ctrl+Shift+S)" aria-pressed="true"><svg aria-hidden="true"><use href="#i-spark"/></svg><span>Sammy</span></button>
+  </div>
+  <div id="progress" aria-hidden="true"></div>
+
+  <aside id="panel" aria-label="Sammy assistant">
+    <header>
+      <div class="who"><span class="orb" aria-hidden="true"></span><div><b>Sammy</b><small id="status" role="status" aria-live="polite">Ready</small></div></div>
+      <span id="where" title=""></span>
+      <button class="ico sm" id="tasksBtn" title="All tasks — every tab, main Sammy and schedules" aria-label="Show all Sammy tasks"><svg><use href="#i-spark"/></svg></button>
+    </header>
+    <section id="dl" hidden aria-label="Downloads">
+      <div class="dlHead"><b>Downloads</b><button class="ico sm" id="dlClose" aria-label="Close downloads"><svg><use href="#i-stop"/></svg></button></div>
+      <div id="dlList"><p class="empty">Nothing downloaded yet.</p></div>
+    </section>
+    <section id="teach" hidden aria-label="Teach Sammy">
+      <div class="dlHead"><b>Teach Sammy</b><button class="ico sm" id="teachClose" aria-label="Close Teach Sammy"><svg><use href="#i-stop"/></svg></button></div>
+      <div id="teachBody"></div>
+    </section>
+    <section id="profs" hidden aria-label="Profiles">
+      <div class="dlHead"><b>Profiles</b><button class="ico sm" id="profClose" aria-label="Close profiles"><svg><use href="#i-stop"/></svg></button></div>
+      <p class="empty">Each profile is its own browser: separate logins, cookies, history, bookmarks and tabs.</p>
+      <div id="profList"></div>
+      <div class="profActions"><button class="btn ghost" id="profGuest" type="button">Guest mode</button><button class="btn ghost" id="profManage" type="button">Manage profiles…</button></div>
+      <form id="profForm" class="profForm"><label for="profName" class="sr">New profile name</label><input id="profName" maxlength="120" placeholder="Name or email (College, Work…)" autocomplete="off"><button class="btn primary" type="submit">Create</button></form>
+      <p id="profMsg" class="empty" role="status"></p>
+    </section>
+    <section id="tasks" hidden aria-label="All tasks">
+      <div class="dlHead"><b>Everything Sammy is doing</b><button class="ico sm" id="tasksClose" aria-label="Close tasks"><svg><use href="#i-stop"/></svg></button></div>
+      <div id="tasksList"></div>
+    </section>
+    <section id="sched" hidden aria-label="Scheduled tasks">
+      <div class="dlHead"><b>Scheduled tasks</b><button class="ico sm" id="schedClose" aria-label="Close scheduled tasks"><svg><use href="#i-stop"/></svg></button></div>
+      <p class="empty" id="schedNote">Tell Sammy: "every weekday at 8 open my college portal and check for new assignments".</p>
+      <div id="schedList"></div>
+    </section>
+    <div id="log" role="log" aria-label="Conversation with Sammy" aria-live="polite" tabindex="0">
+      <div class="hello">
+        <h2>What should we do?</h2>
+        <p>I see and control every tab in this browser — ask about the page, or hand me a whole task.</p>
+        <div class="chips">
+          <button class="chip" data-ask="1">Summarise this page</button>
+          <button class="chip">Find the cheapest option here</button>
+          <button class="chip">Compare the top 3 results and open the best</button>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="composer">
+        <label for="input" class="sr">Message to Sammy</label>
+        <textarea id="input" rows="2" placeholder="Ask or tell Sammy…  (Enter to run)"></textarea>
+        <div class="row">
+          <button id="mic" class="ico round" aria-pressed="false" title="Talk (Ctrl+Shift+Space)" aria-label="Talk to Sammy"><svg><use href="#i-mic"/></svg></button>
+          <span class="hint"></span>
+          <button id="ask" class="btn ghost" title="Answer about this page without changing it"><svg aria-hidden="true"><use href="#i-eye"/></svg>Ask</button>
+          <button id="doit" class="btn primary"><svg aria-hidden="true"><use href="#i-send"/></svg>Do it</button>
+          <button id="stop" class="btn danger" hidden><svg aria-hidden="true"><use href="#i-stop"/></svg>Stop</button>
+        </div>
+      </div>
+    </footer>
+  </aside>
+  <script src="browser-intents.js"></script>
+  <script src="browser-shell.js"></script>
+  <script src="browser-voice.js"></script>
+</body>
+</html>

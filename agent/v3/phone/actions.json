@@ -1,0 +1,65 @@
+[
+  { "id": "media", "name": "Media", "icon": "🎬", "items": [
+    ["Play / pause", "pause", "⏯️"], ["Resume", "resume", "▶️"], ["Next", "next track", "⏭️"], ["Previous", "previous track", "⏮️"],
+    ["Full screen", "full screen", "⛶"], ["Exit full screen", "exit full screen", "🗗"], ["Forward 10s", "forward 10 seconds", "⏩"], ["Back 10s", "rewind 10 seconds", "⏪"],
+    ["Forward 30s", "forward 30 seconds", "⏩"], ["Back 30s", "rewind 30 seconds", "⏪"], ["Forward 1 min", "forward 60 seconds", "⏩"], ["Back 1 min", "rewind 60 seconds", "⏪"],
+    ["Like it", "like it", "❤️"], ["What's playing", "what song is playing", "🎵"], ["Next reel", "next reel", "👇"], ["Previous reel", "previous reel", "👆"]
+  ] },
+  { "id": "sound", "name": "Sound & light", "icon": "🔊", "items": [
+    ["Volume up", "volume up", "🔊"], ["Volume down", "volume down", "🔉"], ["Mute", "mute", "🔇"], ["Unmute", "unmute", "🔈"],
+    ["Volume 0", "set volume to 0", "0️⃣"], ["Volume 10", "set volume to 10", "🔈"], ["Volume 25", "set volume to 25", "🔉"], ["Volume 50", "set volume to 50", "🔉"], ["Volume 75", "set volume to 75", "🔊"], ["Volume 100", "set volume to 100", "📢"],
+    ["Brighter", "brightness up", "🔆"], ["Dimmer", "brightness down", "🔅"],
+    ["Brightness 10", "set brightness to 10", "🌘"], ["Brightness 30", "set brightness to 30", "🌗"], ["Brightness 60", "set brightness to 60", "🌖"], ["Brightness 100", "set brightness to 100", "🌕"]
+  ] },
+  { "id": "play", "name": "Play", "icon": "🎧", "items": [
+    ["Lofi beats", "play lofi beats", "🌙"], ["Telugu hits", "play latest telugu songs", "🎶"], ["Hindi hits", "play latest hindi songs", "🎶"], ["English pop", "play english pop hits", "🎤"],
+    ["Devotional", "play telugu devotional songs", "🪔"], ["Workout mix", "play workout music", "🏋️"], ["Focus music", "play deep focus music", "🧠"], ["Sleep sounds", "play relaxing sleep sounds", "😴"],
+    ["Rain sounds", "play rain sounds", "🌧️"], ["Old melodies", "play old telugu melody songs", "📻"], ["Instrumental", "play instrumental music", "🎻"], ["Party mix", "play party songs", "🎉"],
+    ["News live", "play telugu news live", "📺"], ["Cricket highlights", "play latest cricket highlights", "🏏"], ["Comedy", "play telugu comedy scenes", "😂"], ["Trailers", "play latest movie trailers", "🍿"]
+  ] },
+  { "id": "sites", "name": "Websites", "icon": "🌐", "items": [
+    ["YouTube", "open youtube", "▶️"], ["Google", "open google", "🔎"], ["Gmail", "open gmail", "✉️"], ["WhatsApp", "open whatsapp", "💬"],
+    ["Instagram", "open instagram", "📸"], ["Facebook", "open facebook", "👥"], ["X", "open twitter", "✖️"], ["LinkedIn", "open linkedin", "💼"],
+    ["GitHub", "open github", "🐙"], ["Reddit", "open reddit", "👽"], ["Netflix", "open netflix", "🎞️"], ["Prime Video", "open prime video", "🎬"],
+    ["Hotstar", "open hotstar", "⭐"], ["Spotify", "open spotify", "🎧"], ["Amazon", "open amazon", "📦"], ["Flipkart", "open flipkart", "🛒"],
+    ["Maps", "open google maps", "🗺️"], ["Drive", "open google drive", "☁️"], ["Calendar", "open google calendar", "📅"], ["ChatGPT", "open chatgpt", "🤖"],
+    ["Wikipedia", "open wikipedia", "📚"], ["Stack Overflow", "open stackoverflow", "🧩"], ["Swiggy", "open swiggy", "🍔"], ["Zomato", "open zomato", "🍛"],
+    ["BookMyShow", "open bookmyshow", "🎟️"], ["IRCTC", "open irctc", "🚆"], ["Telegram", "open telegram", "📨"], ["Pinterest", "open pinterest", "📌"]
+  ] },
+  { "id": "window", "name": "Windows", "icon": "🪟", "items": [
+    ["Show desktop", "show desktop", "🖥️"], ["Minimise", "minimize this window", "➖"], ["Maximise", "maximize this window", "⬜"], ["Switch window", "press alt tab", "🔀"],
+    ["Task view", "press win tab", "🗂️"], ["Snap left", "press win left", "⬅️"], ["Snap right", "press win right", "➡️"], ["Close window", "press alt f4", "❌"],
+    ["File Explorer", "press win e", "📁"], ["Settings", "press win i", "⚙️"], ["Search", "press win s", "🔍"], ["Run box", "press win r", "🏃"],
+    ["Action centre", "press win a", "🧰"], ["Clipboard history", "press win v", "📋"], ["Emoji panel", "press win period", "😀"], ["Task Manager", "press ctrl shift esc", "📊"],
+    ["New desktop", "press win ctrl d", "➕"], ["Next desktop", "press win ctrl right", "⏭️"], ["Previous desktop", "press win ctrl left", "⏮️"], ["Lock laptop", "lock the computer", "🔒"],
+    ["Screenshot", "take a screenshot", "📸"], ["Dark mode", "turn on dark mode", "🌑"], ["Light mode", "turn on light mode", "☀️"], ["Downloads folder", "open downloads folder", "⬇️"]
+  ] },
+  { "id": "browser", "name": "Browser", "icon": "🧭", "items": [
+    ["Scroll down", "scroll down", "⬇️"], ["Scroll up", "scroll up", "⬆️"], ["Top", "scroll to top", "⏫"], ["Bottom", "scroll to bottom", "⏬"],
+    ["Back", "previous page", "◀️"], ["Forward", "go forward a page", "▶️"], ["Reload", "reload", "🔄"], ["Close tab", "close this tab", "❎"],
+    ["New tab", "press ctrl t", "➕"], ["Reopen tab", "press ctrl shift t", "♻️"], ["Next tab", "press ctrl tab", "⏭️"], ["Previous tab", "press ctrl shift tab", "⏮️"],
+    ["Zoom in", "press ctrl plus", "🔍"], ["Zoom out", "press ctrl minus", "🔎"], ["Reset zoom", "press ctrl 0", "🎯"], ["Find on page", "press ctrl f", "🕵️"],
+    ["History", "press ctrl h", "🕘"], ["Downloads", "press ctrl j", "📥"], ["Bookmark page", "press ctrl d", "🔖"], ["Address bar", "press ctrl l", "🔗"]
+  ] },
+  { "id": "keys", "name": "Keys", "icon": "⌨️", "items": [
+    ["Enter", "press enter", "⏎"], ["Escape", "press escape", "⎋"], ["Tab", "press tab", "↹"], ["Space", "press space", "␣"],
+    ["Backspace", "press backspace", "⌫"], ["Delete", "press delete", "⌦"], ["Up", "press up", "⬆️"], ["Down", "press down", "⬇️"],
+    ["Left", "press left", "⬅️"], ["Right", "press right", "➡️"], ["Home", "press home", "⤒"], ["End", "press end", "⤓"],
+    ["Page up", "press page up", "⇞"], ["Page down", "press page down", "⇟"], ["Copy", "press ctrl c", "📄"], ["Paste", "press ctrl v", "📋"],
+    ["Cut", "press ctrl x", "✂️"], ["Undo", "press ctrl z", "↩️"], ["Redo", "press ctrl y", "↪️"], ["Select all", "press ctrl a", "🔲"],
+    ["Save", "press ctrl s", "💾"], ["Print", "press ctrl p", "🖨️"], ["New", "press ctrl n", "🆕"], ["Open file", "press ctrl o", "📂"],
+    ["F1", "press f1", "①"], ["F2 rename", "press f2", "②"], ["F5 refresh", "press f5", "⑤"], ["F11 full", "press f11", "⛶"], ["F12", "press f12", "⑫"], ["Windows key", "press win", "🪟"]
+  ] },
+  { "id": "time", "name": "Timers", "icon": "⏰", "items": [
+    ["1 minute", "set a timer for 1 minute", "⏱️"], ["3 minutes", "set a timer for 3 minutes", "⏱️"], ["5 minutes", "set a timer for 5 minutes", "⏱️"], ["10 minutes", "set a timer for 10 minutes", "⏲️"],
+    ["15 minutes", "set a timer for 15 minutes", "⏲️"], ["25 min focus", "set a timer for 25 minutes", "🍅"], ["30 minutes", "set a timer for 30 minutes", "⏲️"], ["1 hour", "set a timer for 60 minutes", "⌛"],
+    ["Drink water", "remind me to drink water in 30 minutes", "💧"], ["Take a break", "remind me to take a break in 45 minutes", "🧘"], ["Stretch", "remind me to stretch in 20 minutes", "🤸"], ["Alarm 6 AM", "set an alarm for 6 am", "🌅"],
+    ["Alarm 7 AM", "set an alarm for 7 am", "⏰"], ["Alarm 8 AM", "set an alarm for 8 am", "⏰"]
+  ] },
+  { "id": "info", "name": "Ask", "icon": "✨", "items": [
+    ["Battery", "battery status", "🔋"], ["Time", "what time is it", "🕒"], ["Date", "what is today's date", "📆"], ["Weather", "what is the weather today", "⛅"],
+    ["News", "today's top news", "📰"], ["Cricket score", "latest cricket score", "🏏"], ["Bitcoin", "bitcoin price", "₿"], ["Dollar rate", "dollar to rupee rate", "💵"],
+    ["Storage", "how much storage is free", "💽"], ["Wi-Fi status", "is wifi on", "📶"], ["Bluetooth status", "is bluetooth on", "🦷"], ["What's on screen", "what is on my screen", "👀"],
+    ["About me", "what do you remember about me", "🧠"], ["Tell a joke", "tell me a joke", "😄"], ["Motivate me", "give me one line of motivation", "🚀"], ["Study tip", "give me one study tip", "📖"]
+  ] }
+]

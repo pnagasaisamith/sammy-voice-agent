@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en" data-theme="carbon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Settings - Sammy Browser</title>
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to settings</a>
+
+  <div class="app">
+    <aside class="side">
+      <a class="brand" href="settings.html" aria-label="Sammy Browser settings">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="mk-a" x="2" y="2" width="28" height="28" rx="9"/><circle class="mk-b" cx="16" cy="16" r="6.2"/><circle class="mk-c" cx="16" cy="16" r="2.6"/></svg>
+        <span class="brand-t"><b>Settings</b><small>Sammy Browser</small></span>
+      </a>
+      <nav class="nav" aria-label="Settings sections">
+        <ul id="navList"></ul>
+      </nav>
+      <button class="collapse" type="button" id="collapse" aria-pressed="false" aria-label="Collapse sidebar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M9.5 4.5v15"/><path class="chev" d="M15.5 9.5l-2.5 2.5 2.5 2.5"/></svg>
+        <span>Collapse</span>
+      </button>
+    </aside>
+
+    <div class="col">
+      <header class="topbar">
+        <div class="navselect">
+          <label for="navSelect" class="sr">Go to section</label>
+          <select id="navSelect"></select>
+        </div>
+        <div class="search" role="search">
+          <svg class="lens" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <label for="q" class="sr">Search settings</label>
+          <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="palette" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search settings">
+          <kbd class="hint" aria-hidden="true">Ctrl K</kbd>
+          <button type="button" class="clear" id="qClear" aria-label="Clear search" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+          <div class="palette" id="palette" role="listbox" aria-label="Search results" hidden></div>
+        </div>
+        <span class="saved" id="saved" aria-hidden="true" hidden><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span id="savedT">Saved</span></span>
+        <span class="badge-preview" id="previewBadge" hidden>Preview mode - not saving</span>
+      </header>
+
+      <div class="banner" id="offlineBanner" role="alert" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.2v.1"/></svg>
+        <span>Open this page in Sammy Browser to change settings. The controls below are read-only here.</span>
+      </div>
+
+      <main id="main" tabindex="-1">
+
+      <!-- 1 ------------------------------------------------------------ -->
+      <section class="sec" id="you" data-title="You and Sammy" data-icon="user" data-kw="profile account sign in sync google">
+        <h2>You and Sammy</h2>
+        <div class="card hero-card">
+          <div class="hero" aria-hidden="true">
+            <svg viewBox="0 0 680 170" preserveAspectRatio="xMidYMid slice">
+              <circle class="il-glow" cx="120" cy="150" r="130"/>
+              <circle class="il-glow2" cx="580" cy="30" r="120"/>
+              <g class="il-float f1"><circle class="il-sand" cx="210" cy="44" r="7"/></g>
+              <g class="il-float f2"><circle class="il-mint" cx="470" cy="38" r="9"/></g>
+              <g class="il-float f3"><path class="il-lilac" d="M520 118l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/></g>
+              <g class="il-float f4"><circle class="il-rose" cx="168" cy="118" r="5"/></g>
+              <rect class="il-win" x="250" y="30" width="180" height="116" rx="14"/>
+              <path class="il-bar" d="M250 44a14 14 0 0 1 14-14h152a14 14 0 0 1 14 14v10H250z"/>
+              <circle class="il-d1" cx="266" cy="42" r="3.2"/><circle class="il-d2" cx="278" cy="42" r="3.2"/><circle class="il-d3" cx="290" cy="42" r="3.2"/>
+              <rect class="il-pill" x="304" y="37" width="96" height="10" rx="5"/>
+              <circle class="il-face" cx="340" cy="98" r="26"/>
+              <circle class="il-eye" cx="331" cy="94" r="3"/><circle class="il-eye" cx="349" cy="94" r="3"/>
+              <path class="il-smile" d="M329 106c6 7 16 7 22 0"/>
+              <g class="il-cursor"><path d="M392 108l22 9-9 3-3 9z"/></g>
+            </svg>
+          </div>
+          <div class="profile-row">
+            <span class="avatar" id="meAvatar" aria-hidden="true">S</span>
+            <div class="profile-t">
+              <p class="row-t" id="meName">Loading profile</p>
+              <p class="row-d">Current profile. Each profile keeps its own tabs, logins and history.</p>
+            </div>
+            <a class="btn primary" id="manageProfiles" href="profiles.html">Manage profiles</a>
+          </div>
+          <div class="row">
+            <div class="row-text">
+              <p class="row-t">Sign-in and sync</p>
+              <p class="row-d">Sign-in and sync are not available yet. Everything stays on this device.</p>
+            </div>
+            <span class="pill pill-off">Not available yet</span>
+          </div>
+        </div>
+        <div class="bento" id="bento" aria-label="At a glance">
+          <button class="tile" type="button" data-go="privacy"><span class="tile-k">Ad shield</span><b class="tile-v" id="tAd">-</b><span class="tile-h">Blocks ads on every site</span></button>
+          <button class="tile" type="button" data-go="performance"><span class="tile-k">Memory Saver</span><b class="tile-v" id="tSleep">-</b><span class="tile-h">Unloads idle tabs</span></button>
+          <button class="tile" type="button" data-go="ai"><span class="tile-k">Autonomy</span><b class="tile-v" id="tMode">-</b><span class="tile-h">What Sammy may do alone</span></button>
+          <button class="tile wide" type="button" data-go="appearance"><span class="tile-k">Look</span><b class="tile-v" id="tTheme">-</b><span class="tile-dots" aria-hidden="true"><i class="d1"></i><i class="d2"></i><i class="d3"></i></span><span class="tile-h">Theme and accent</span></button>
+        </div>
+      </section>
+
+      <!-- 2 ------------------------------------------------------------ -->
+      <section class="sec" id="autofill" data-title="Autofill and passwords" data-icon="key" data-kw="passwords saved login username sign in autofill never save dpapi encrypted">
+        <h2>Autofill and passwords</h2>
+        <div class="card" aria-labelledby="pwo-h">
+          <div class="row">
+            <div class="row-text">
+              <p class="row-t" id="pwo-h">Offer to save passwords</p>
+              <p class="row-d">When you sign in to a site, Sammy Browser asks whether to keep the password for next time.</p>
+            </div>
+            <label class="switch"><input type="checkbox" role="switch" data-setting="offerToSavePasswords" aria-labelledby="pwo-h"><span class="track" aria-hidden="true"></span></label>
+          </div>
+          <div class="note-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.1 8.2-7.5 9.8-4.4-1.6-7.5-5.2-7.5-9.8V5.8z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><p>Passwords are encrypted with Windows (DPAPI) and stay on this device; Sammy never reads them into chats or logs.</p></div>
+        </div>
+        <div class="card" aria-labelledby="pw-h">
+          <div class="card-h"><h3 id="pw-h">Saved passwords</h3><p>Only the site and username are shown here. Passwords are never displayed.</p></div>
+          <div class="field">
+            <svg class="lens" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <label for="pwSearch" class="sr">Search saved passwords</label>
+            <input id="pwSearch" type="text" autocomplete="off" spellcheck="false" placeholder="Search sites and usernames">
+          </div>
+          <div id="pwList" class="plist" aria-live="polite"></div>
+        </div>
+        <div class="card" aria-labelledby="nv-h">
+          <div class="card-h"><h3 id="nv-h">Never saved</h3><p>Sites where you chose not to save passwords.</p></div>
+          <div id="neverList" class="plist" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 3 ------------------------------------------------------------ -->
+      <section class="sec" id="privacy" data-title="Privacy and security" data-icon="shield" data-kw="cookies cache history clear permissions camera microphone location notifications ads adblock shield exceptions">
+        <h2>Privacy and security</h2>
+
+        <div class="card" aria-labelledby="cd-h">
+          <div class="card-h"><h3 id="cd-h">Clear browsing data</h3><p>Removes data from the profile you are using now.</p></div>
+          <div class="checks" role="group" aria-labelledby="cd-h">
+            <label class="chk"><input type="checkbox" data-clear="cookies" checked><span class="box" aria-hidden="true"></span><span class="chk-t">Cookies and other site data<small>Signs you out of most sites.</small></span></label>
+            <label class="chk"><input type="checkbox" data-clear="cache" checked><span class="box" aria-hidden="true"></span><span class="chk-t">Cached images and files<small>Frees up space. Some pages load slower the first time.</small></span></label>
+            <label class="chk"><input type="checkbox" data-clear="history"><span class="box" aria-hidden="true"></span><span class="chk-t">Browsing history<small>Pages you have visited.</small></span></label>
+            <label class="chk"><input type="checkbox" data-clear="downloads"><span class="box" aria-hidden="true"></span><span class="chk-t">Download list<small>Clears the list only. Files stay in your folder.</small></span></label>
+          </div>
+          <div class="row row-foot">
+            <p class="row-d" id="clearResult" role="status" aria-live="polite">Pick what to clear.</p>
+            <button class="btn danger" type="button" id="clearBtn">Clear data</button>
+          </div>
+        </div>
+
+        <div class="card" aria-labelledby="sp-h">
+          <div class="card-h card-h-split">
+            <div><h3 id="sp-h">Site permissions</h3><p>What sites may use, like camera, microphone, location and notifications.</p></div>
+            <div class="inline-confirm" id="permResetWrap">
+              <button class="btn sm" type="button" id="permReset">Reset all</button>
+            </div>
+          </div>
+          <div id="permList" class="plist" aria-live="polite"></div>
+        </div>
+
+        <div class="card" aria-labelledby="ad-h">
+          <div class="card-h"><h3 id="ad-h">Ad shield</h3></div>
+          <div class="row">
+            <div class="row-text">
+              <p class="row-t" id="adLabel">Block ads</p>
+              <p class="row-d">Stops ad requests on the network, hides empty ad boxes left behind, and skips video ads on YouTube. It cannot remove every ad, and some sites may break. Use the shield in the toolbar to allow one site.</p>
+            </div>
+            <label class="switch"><input type="checkbox" role="switch" data-setting="adblockEnabled" aria-labelledby="adLabel"><span class="track" aria-hidden="true"></span></label>
+          </div>
+          <div class="sub">
+            <p class="sub-t" id="exH">Sites where the shield is off</p>
+            <div id="allowList" class="plist" aria-labelledby="exH"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 ------------------------------------------------------------ -->
+      <section class="sec" id="performance" data-title="Performance" data-icon="bolt" data-kw="memory saver sleep tabs idle ram">
+        <h2>Performance</h2>
+        <div class="card">
+          <div class="row">
+            <div class="row-text">
+              <p class="row-t" id="sleepLabel">Memory Saver</p>
+              <p class="row-d">Tabs idle for 10 minutes are unloaded to free memory. They reload when you click them.</p>
+            </div>
+            <label class="switch"><input type="checkbox" role="switch" data-setting="sleepTabs" aria-labelledby="sleepLabel"><span class="track" aria-hidden="true"></span></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 ------------------------------------------------------------ -->
+      <section class="sec" id="ai" data-title="AI in Sammy" data-icon="spark" data-kw="autonomy mode observe assist autonomous missions agent voice panel shortcuts proactive suggestions nudge">
+        <h2>AI in Sammy</h2>
+        <div class="card" aria-labelledby="mode-h">
+          <div class="card-h"><h3 id="mode-h">How much Sammy may do on its own</h3><p>Applies to missions and anything Sammy does in your tabs.</p></div>
+          <div class="modes" role="radiogroup" aria-labelledby="mode-h" id="modeGroup">
+            <label class="mode"><input class="sr" type="radio" name="mode" value="observe"><span class="mode-b"><span class="mode-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Observe</b><span>Sammy only watches and answers. It does not click or type.</span></span></label>
+            <label class="mode"><input class="sr" type="radio" name="mode" value="assist"><span class="mode-b"><span class="mode-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><b>Assist</b><span>Sammy asks before it acts. You approve each step.</span></span></label>
+            <label class="mode"><input class="sr" type="radio" name="mode" value="autonomous"><span class="mode-b"><span class="mode-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg></span><b>Autonomous</b><span>Sammy acts on its own, but still asks for risky things.</span></span></label>
+          </div>
+          <p class="row-d status-line" id="modeStatus" role="status" aria-live="polite">Loading mode</p>
+        </div>
+        <div class="card" aria-labelledby="pro-h">
+          <div class="card-h"><h3 id="pro-h">Proactive suggestions</h3><p>How often Sammy speaks up without being asked.</p></div>
+          <div class="modes" role="radiogroup" aria-labelledby="pro-h" id="proGroup">
+            <label class="mode"><input class="sr" type="radio" name="proactive" value="quiet"><span class="mode-b"><span class="mode-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5h4"/></svg></span><b>Quiet</b><span>Only urgent alerts. This is the default.</span></span></label>
+            <label class="mode"><input class="sr" type="radio" name="proactive" value="balanced"><span class="mode-b"><span class="mode-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></span><b>Balanced</b><span>Urgent alerts plus the occasional nudge.</span></span></label>
+            <label class="mode"><input class="sr" type="radio" name="proactive" value="active"><span class="mode-b"><span class="mode-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg></span><b>Active</b><span>More suggestions, more often.</span></span></label>
+          </div>
+          <p class="row-d status-line" id="proStatus" role="status" aria-live="polite">Loading</p>
+          <div class="nudge"><p class="nudge-k">What Sammy would say right now</p><p class="nudge-v none" id="nudgeText">Checking</p></div>
+        </div>
+        <div class="card">
+          <div class="row">
+            <div class="row-text"><p class="row-t">Sammy always asks first</p><p class="row-d">Before sending a message, buying something, deleting something or changing settings, in every mode.</p></div>
+            <span class="pill pill-ok">Always on</span>
+          </div>
+          <div class="row">
+            <div class="row-text"><p class="row-t">Open the Sammy panel</p></div>
+            <span class="keys"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>S</kbd></span>
+          </div>
+          <div class="row">
+            <div class="row-text"><p class="row-t">Talk to Sammy</p></div>
+            <span class="keys"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6 ------------------------------------------------------------ -->
+      <section class="sec" id="appearance" data-title="Appearance" data-icon="palette" data-kw="theme color accent density compact font size text animation motion dark light">
+        <h2>Appearance</h2>
+
+        <div class="card" aria-labelledby="th-h">
+          <div class="card-h"><h3 id="th-h">Theme</h3><p>Applies to the browser and to Sammy's pages. Changes show instantly.</p></div>
+          <div class="themes" role="radiogroup" aria-labelledby="th-h" id="themeGroup"></div>
+        </div>
+
+        <div class="card" aria-labelledby="ac-h">
+          <div class="card-h"><h3 id="ac-h">Accent colour</h3><p>Used for focus rings, selections and primary buttons.</p></div>
+          <div class="accent-wrap">
+            <div class="swatches" role="radiogroup" aria-labelledby="ac-h" id="accentGroup"></div>
+            <div class="hex">
+              <label for="hexIn">Custom</label>
+              <span class="hex-in"><span class="hex-chip" id="hexChip" aria-hidden="true"></span><input id="hexIn" type="text" inputmode="text" maxlength="7" spellcheck="false" autocomplete="off" placeholder="#5EC8FF" aria-describedby="hexErr"></span>
+              <span class="hex-err" id="hexErr" role="status"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="row">
+            <div class="row-text"><p class="row-t" id="denH">Density</p><p class="row-d">Compact tightens spacing in lists and menus.</p></div>
+            <div class="seg" role="radiogroup" aria-labelledby="denH">
+              <label><input class="sr" type="radio" name="density" value="comfortable" data-setting="density"><span>Comfortable</span></label>
+              <label><input class="sr" type="radio" name="density" value="compact" data-setting="density"><span>Compact</span></label>
+            </div>
+          </div>
+          <div class="row">
+            <div class="row-text"><p class="row-t" id="fsH">Font size</p><p class="row-d">Scales text across Sammy's interface.</p></div>
+            <div class="slider"><span class="slider-a" aria-hidden="true">A</span><input type="range" min="0.85" max="1.4" step="0.05" data-setting="fontScale" aria-labelledby="fsH"><span class="slider-A" aria-hidden="true">A</span><output class="slider-v" data-fs-out>100%</output></div>
+          </div>
+          <div class="row">
+            <div class="row-text"><p class="row-t" id="mtH">Animation</p><p class="row-d">Reduced turns off ripples, spotlights and springy motion.</p></div>
+            <div class="seg" role="radiogroup" aria-labelledby="mtH">
+              <label><input class="sr" type="radio" name="motion" value="full" data-setting="motion"><span>Full</span></label>
+              <label><input class="sr" type="radio" name="motion" value="reduced" data-setting="motion"><span>Reduced</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="card live" aria-label="Live preview">
+          <p class="live-t">Live preview</p>
+          <div class="live-win">
+            <div class="live-bar"><span class="live-tab"><i class="dot" aria-hidden="true"></i>New tab</span><span class="live-addr">sammy.local</span></div>
+            <div class="live-body">
+              <p class="live-h">Your browser has an operator.</p>
+              <p class="live-p">This is how text, links and buttons look with your choices.</p>
+              <span class="live-btns"><span class="btn primary sm is-static">Primary</span><span class="btn sm is-static">Secondary</span><span class="live-link">A link</span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 ------------------------------------------------------------ -->
+      <section class="sec" id="search" data-title="Search engine" data-icon="search" data-kw="google duckduckgo bing brave address bar">
+        <h2>Search engine</h2>
+        <div class="card" aria-labelledby="se-h">
+          <div class="card-h"><h3 id="se-h">Search engine used in the address bar</h3></div>
+          <div class="opts" role="radiogroup" aria-labelledby="se-h">
+            <label class="opt"><input type="radio" name="searchEngine" value="google" data-setting="searchEngine"><span class="rad" aria-hidden="true"></span><span class="opt-t">Google<small>google.com</small></span></label>
+            <label class="opt"><input type="radio" name="searchEngine" value="duckduckgo" data-setting="searchEngine"><span class="rad" aria-hidden="true"></span><span class="opt-t">DuckDuckGo<small>duckduckgo.com</small></span></label>
+            <label class="opt"><input type="radio" name="searchEngine" value="bing" data-setting="searchEngine"><span class="rad" aria-hidden="true"></span><span class="opt-t">Bing<small>bing.com</small></span></label>
+            <label class="opt"><input type="radio" name="searchEngine" value="brave" data-setting="searchEngine"><span class="rad" aria-hidden="true"></span><span class="opt-t">Brave Search<small>search.brave.com</small></span></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8 ------------------------------------------------------------ -->
+      <section class="sec" id="default" data-title="Default browser" data-icon="globe" data-kw="windows default apps links">
+        <h2>Default browser</h2>
+        <div class="card">
+          <div class="row">
+            <div class="row-text">
+              <p class="row-t">Make Sammy Browser your default browser</p>
+              <p class="row-d">This opens Windows Default apps. Windows requires you to choose Sammy Browser and click Set default yourself, Sammy cannot do that step for you.</p>
+              <p class="row-d note" id="defaultMsg" role="status" aria-live="polite"></p>
+            </div>
+            <button class="btn primary" type="button" id="defaultBtn">Make Sammy Browser default</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9 ------------------------------------------------------------ -->
+      <section class="sec" id="startup" data-title="On startup" data-icon="power" data-kw="restore tabs new tab profile picker launch">
+        <h2>On startup</h2>
+        <div class="card" aria-labelledby="su-h">
+          <div class="card-h"><h3 id="su-h">When Sammy Browser opens</h3></div>
+          <div class="opts" role="radiogroup" aria-labelledby="su-h">
+            <label class="opt"><input type="radio" name="startup" value="restore" data-setting="startup"><span class="rad" aria-hidden="true"></span><span class="opt-t">Continue where you left off<small>Reopens the tabs from last time.</small></span></label>
+            <label class="opt"><input type="radio" name="startup" value="newtab" data-setting="startup"><span class="rad" aria-hidden="true"></span><span class="opt-t">Open the New tab page<small>Starts fresh every time.</small></span></label>
+            <label class="opt"><input type="radio" name="startup" value="picker" data-setting="startup"><span class="rad" aria-hidden="true"></span><span class="opt-t">Ask which profile to use<small>Shows "Who's using Sammy?" first.</small></span></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 ----------------------------------------------------------- -->
+      <section class="sec" id="languages" data-title="Languages" data-icon="lang" data-kw="english translate spell check">
+        <h2>Languages</h2>
+        <div class="card soon">
+          <svg class="soon-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M8.5 4v2M6 6c.6 3 2.6 5.2 5.5 6.5M11 6c-.6 3-2.8 5.2-6 6.8M13 20l3.5-8.5L20 20M14.2 17.2h4.6"/></svg>
+          <div>
+            <p class="row-t">English only <span class="pill pill-off">Not available yet</span></p>
+            <p class="row-d">Sammy Browser's interface is in English. Choosing other languages, spell-check languages and page translation are not built yet.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11 ----------------------------------------------------------- -->
+      <section class="sec" id="downloads" data-title="Downloads" data-icon="download" data-kw="folder location save files">
+        <h2>Downloads</h2>
+        <div class="card">
+          <div class="row">
+            <div class="row-text">
+              <p class="row-t" id="dlH">Location</p>
+              <p class="row-d path" id="dlPath" aria-labelledby="dlH">Windows Downloads folder</p>
+            </div>
+            <span class="btn-group">
+              <button class="btn" type="button" id="dlChange">Change</button>
+              <button class="btn" type="button" id="dlDefault">Use default</button>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12 ----------------------------------------------------------- -->
+      <section class="sec" id="a11y" data-title="Accessibility" data-icon="access" data-kw="reduced motion font size keyboard shortcuts cheat sheet">
+        <h2>Accessibility</h2>
+        <div class="card">
+          <div class="row">
+            <div class="row-text"><p class="row-t" id="rmLabel">Reduce motion</p><p class="row-d">Turns off most animation. Same as Animation in Appearance. Sammy also follows your Windows animation setting on its pages.</p></div>
+            <label class="switch"><input type="checkbox" role="switch" id="rmSwitch" aria-labelledby="rmLabel"><span class="track" aria-hidden="true"></span></label>
+          </div>
+          <div class="row">
+            <div class="row-text"><p class="row-t" id="fs2H">Font size</p><p class="row-d">Same as Font size in Appearance.</p></div>
+            <div class="slider"><span class="slider-a" aria-hidden="true">A</span><input type="range" min="0.85" max="1.4" step="0.05" data-setting="fontScale" aria-labelledby="fs2H"><span class="slider-A" aria-hidden="true">A</span><output class="slider-v" data-fs-out>100%</output></div>
+          </div>
+        </div>
+        <div class="card" aria-labelledby="ks-h">
+          <div class="card-h"><h3 id="ks-h">Keyboard shortcuts</h3></div>
+          <dl class="keylist">
+            <div><dt>New tab</dt><dd><kbd>Ctrl</kbd><kbd>T</kbd></dd></div>
+            <div><dt>Close tab</dt><dd><kbd>Ctrl</kbd><kbd>W</kbd></dd></div>
+            <div><dt>Reopen closed tab</dt><dd><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>T</kbd></dd></div>
+            <div><dt>Go to address bar</dt><dd><kbd>Ctrl</kbd><kbd>L</kbd></dd></div>
+            <div><dt>Find on page</dt><dd><kbd>Ctrl</kbd><kbd>F</kbd></dd></div>
+            <div><dt>Bookmark this page</dt><dd><kbd>Ctrl</kbd><kbd>D</kbd></dd></div>
+            <div><dt>Downloads</dt><dd><kbd>Ctrl</kbd><kbd>J</kbd></dd></div>
+            <div><dt>Back</dt><dd><kbd>Alt</kbd><kbd>Left</kbd></dd></div>
+            <div><dt>Forward</dt><dd><kbd>Alt</kbd><kbd>Right</kbd></dd></div>
+            <div><dt>Reload</dt><dd><kbd>F5</kbd></dd></div>
+            <div><dt>Sammy panel</dt><dd><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>S</kbd></dd></div>
+            <div><dt>Talk to Sammy</dt><dd><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></dd></div>
+            <div><dt>Settings</dt><dd><kbd>Ctrl</kbd><kbd>,</kbd></dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 13 ----------------------------------------------------------- -->
+      <section class="sec" id="reset" data-title="Reset settings" data-icon="reset" data-kw="restore defaults factory">
+        <h2>Reset settings</h2>
+        <div class="card">
+          <div class="row">
+            <div class="row-text">
+              <p class="row-t">Restore settings to their defaults</p>
+              <p class="row-d">Resets search engine, startup, theme, accent, density, font size, animation, Ad shield, downloads folder and Memory Saver. Your profiles, logins, bookmarks and history are not touched.</p>
+              <p class="row-d note" id="resetMsg" role="status" aria-live="polite"></p>
+            </div>
+            <div class="inline-confirm" id="resetWrap"><button class="btn danger" type="button" id="resetBtn">Reset settings</button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 14 ----------------------------------------------------------- -->
+      <section class="sec" id="extensions" data-title="Extensions" data-icon="puzzle" data-kw="addons chrome unpacked folder">
+        <h2>Extensions</h2>
+        <div class="card">
+          <div id="extList" class="plist" aria-live="polite"></div>
+          <div class="row row-foot">
+            <p class="row-d">Sammy Browser supports a subset of Chrome extension features. To add one, put its unpacked folder in the extensions folder and restart Sammy Browser.</p>
+            <button class="btn" type="button" id="extFolder">Open extensions folder</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 15 ----------------------------------------------------------- -->
+      <section class="sec" id="about" data-title="About Sammy Browser" data-icon="info" data-kw="version electron chromium data folder">
+        <h2>About Sammy Browser</h2>
+        <div class="card">
+          <div class="about-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="mk-a" x="2" y="2" width="28" height="28" rx="9"/><circle class="mk-b" cx="16" cy="16" r="6.2"/><circle class="mk-c" cx="16" cy="16" r="2.6"/></svg><div><p class="row-t">Sammy Browser</p><p class="row-d">Your browser has an operator.</p></div></div>
+          <dl class="about" id="aboutList">
+            <div><dt>Sammy</dt><dd data-about="app">-</dd></div>
+            <div><dt>Electron</dt><dd data-about="electron">-</dd></div>
+            <div><dt>Chromium</dt><dd data-about="chromium">-</dd></div>
+            <div><dt>Current profile</dt><dd data-about="profile">-</dd></div>
+            <div><dt>Data folder</dt><dd data-about="dataDir" class="path">-</dd></div>
+          </dl>
+        </div>
+      </section>
+      <div class="tail" aria-hidden="true"></div>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden><span class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span id="toastT"></span><button type="button" class="toast-undo" id="toastUndo" hidden>Undo</button></div>
+  <script src="settings.js"></script>
+</body>
+</html>
