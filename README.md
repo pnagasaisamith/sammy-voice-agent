@@ -19,7 +19,7 @@
 ---
 
 <div align="center">
-  <img src="assets/demo.svg" width="860" alt="Example Sammy commands: opens YouTube Shorts, volume, draws in Paint, asks you to sign in, never pays on its own" />
+  <img src="assets/features.png" width="900" alt="Sammy: offline wake word, instant lane, free model brain, desktop agent, safety gates, English Telugu Hindi" />
 </div>
 
 ## Why Sammy is different
