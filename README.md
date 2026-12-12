@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="assets/brand/sammy-logo-blue.png" width="120" alt="Sammy logo" />
+<img src="assets/brand/social.png" width="100%" alt="Sammy: a free voice-first AI agent that drives your Windows PC" />
 
-# Sammy — a free, voice-first agent that drives your Windows PC
+# Say "Hey Sammy". Your PC does the rest.
 
-**Say "Hey Sammy" and it opens apps, plays music, searches, books, draws in Paint and works the screen like a person, on free AI tiers.**
+**A free, voice-first agent that opens apps, plays music, searches, draws in Paint and works the screen like a person. No subscription: it runs on free Groq and Gemini tiers.**
+
+<sub>If this saves you a weekend, a ⭐ helps other people find it.</sub>
 
 ![Node](https://img.shields.io/badge/Node.js-20+-339933?logo=nodedotjs&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
@@ -15,6 +17,18 @@
 </div>
 
 ---
+
+<div align="center">
+  <img src="assets/demo.svg" width="860" alt="Example Sammy commands: opens YouTube Shorts, volume, draws in Paint, asks you to sign in, never pays on its own" />
+</div>
+
+## Why Sammy is different
+
+- **Free to run.** No paid API: it fails over between free Groq and Gemini keys.
+- **Fast first.** Everyday commands never touch a model, so they feel instant.
+- **It acts, then checks.** The desktop agent reads the real UI, does one step, verifies it worked, and tries another way if not.
+- **Safe by construction.** Payments, sending, deleting and captchas are stopped in code, not by a prompt.
+- **Built for how people actually talk.** English, Telugu (even typed in English letters) and Hindi.
 
 ## What it does
 
